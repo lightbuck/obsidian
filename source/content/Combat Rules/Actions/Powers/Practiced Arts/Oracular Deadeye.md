@@ -28,7 +28,7 @@
 - *You quickly perform a small ritual to empower your ammunition.*
 - Effect: Roll 1d6,  your next [[Ranged Trait|Ranged]] [[Attack Trait|Attack]] gains one of these Effects depending on the result of that roll: +[[Brutal Trait]](1-2), +[[Surprising Trait]](3-5) or +2d6 Damage (6)
 - [[Charge Trait|Charge]]
-##### Fate does not wait, 1 AP
+##### Destiny does not wait, 1 AP
 - *You let Fate guide your aim, finding weaknesses in the enviroment.*
 - Effect: Your next [[Ranged Trait|Ranged]] [[Attack Trait|Attack]] may ignore breakable cover and it destroys any breakable cover it either shoots through because of this effect or that it targets directly.
 - [[Charge Trait|Charge]]
@@ -38,4 +38,9 @@
 - Condition: Your last action had the [[Charge Trait]]
 - Effect: All Foes on the battlefield count as having the [[Hunted Curse]] until the end of your turn. This effect ends early after you gain at least one point of [[Adrenaline]] from it, after resolving the action from which you gained that amount of [[Adrenaline]].
 - [[Charge Trait]]
+##### Numerological Reload, 2 AP
+- *Description.*
+- Condition: Your previous action had the [[Attack Trait]] and dealt more than 10 damage
+	- Effect: Sum together each digit of the damage dealt with your previous action. Add 7 to that number, then divide that number by 2. The Resulting number equals the amount of times you may increase the size of any one roll in your next action that has the [[Attack Trait]]. You may split these increases between the different rolls as long as those rolls are used to deal damage.
+- [[Charge Trait|Charge]]
 #### Drive Actions
