@@ -59,14 +59,8 @@
 - Condition: You have the [[Daemonized Install]]
 - Effect: Remove the [[Daemonized Install]].
 - -
-#### Reactions: 
-##### Checkout Branch, R
+#### Drive Actions: 
+##### Checkout Branch
 - *Your Daemon manifests and grabs a Foe who is trying to run away from you.*
-- Condition: A Foe adjacent to you moves away from you. 
-- Effect: Deal 1d4 damage and cancel that movement.
-- [[Attack Trait|Attack]]
-##### Backup Repository, R
-- *Your Daemon manifests and protects you from further harm.*
-- Condition: You took damage to health from a [[Melee Trait|Melee]] [[Attack Trait|Attack]] and you do not have the [[Daemonized Install]]
-- Effect: You gain a stack of the [[Impacted Curse]] and go to Maximum Stamina.
-- [[Defend Trait|Defend]] [[Afflict Trait|Afflict]]
+- Effect: Cancel the movement of a Foe that voluntarily moves away from you,
+- [[Driven Trait|Driven]] [[Counter Trait|Counter]]
