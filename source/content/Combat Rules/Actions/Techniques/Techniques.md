@@ -16,4 +16,4 @@ Recommended Armaments:
 ##### DAE
 - *Description.*
 - Effect: 
-- [[Driven Trait|Driven]] [[Woven Trait|Woven]][[Parallel Trait|Parallel]] [[Counter Trait|Counter]]
+- [[Driven Trait|Driven]] [[Woven Trait|Woven]] [[Parallel Trait|Parallel]] [[Counter Trait|Counter]]

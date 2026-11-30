@@ -1,3 +1,4 @@
+#WIP
 *Astracentrism is a martial art, learned specifically within environments in which the only source of gravity is a local Sun. This Aspect of Magic allows the wielder to redirect incoming kinetic energy, which in the right hands make for fighters who are nearly undefeatable in one on one combat.*
 
 ---
