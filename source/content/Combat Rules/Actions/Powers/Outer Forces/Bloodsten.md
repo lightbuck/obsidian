@@ -45,14 +45,12 @@
 - Effect: roll your recovery die twice and choose a result to add to your stamina as normal, while the other result is gained as bonus damage to your next attack.
 - [[Charge Trait|Charge]]
 
-#### Reactions: 
-##### On The Downbeat, R
+#### Drive Actions: 
+##### On The Downbeat
 - *You quickly prepare yourself*
-- Condition: Combat begins
 - Effect: Take a main action from [[Bloodsten]]
-- [[Charge Trait|Charge]]
-##### Polyrhythmical Cross Counter, R
+- [[Driven Trait|Driven]] [[Woven Trait|Woven]]
+##### Polyrhythmical Cross Counter
 - *You are hit by a foe, but you push through the pain and hit back.*
-- Condition: You are targeted by a Foe with an Attack
-- Effect: After resolving the Triggering Attack, deal 1d6 damage to your Foe.
-- [[Melee Trait|Melee]] [[Attack Trait|Attack]]
+- Effect: Deal 1d6 damage to a Foe that attacks you.
+- [[Driven Trait|Driven]] [[Counter Trait|Counter]]
