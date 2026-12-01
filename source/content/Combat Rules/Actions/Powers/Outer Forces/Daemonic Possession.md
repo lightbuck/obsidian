@@ -8,7 +8,11 @@
 - Manifest (Summon Daemon) +3
 	You summon you Daemon as an entity separate from yourself, it can move freely but it needs to be within a 64 meters of you before it unmanifest
 
-#### Actions:
+# Special
+## Free Armament
+For choosing this Power you freely gain a [[Defensive Armament]] with the [[Inherent Aspect]] and the [[Immutable Aspect]].
+# Actions
+#### Main Actions:
 ##### Procedurally Generated Ritual, 1 AP
 - *You feed the Daemon with your own Life Force.*
 - Effect: Roll your [[Health and Stamina#^7170e3|Recovery Die]] twice and choose a result.

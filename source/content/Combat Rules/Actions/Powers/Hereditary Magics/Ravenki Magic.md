@@ -6,6 +6,10 @@
 [[Skills]]:
 - "Name Knowledge"
 - "Work with Name"
+# Special
+## Free Armament
+For choosing this Power you freely gain a [[Vehicle Armament]] with the [[Flying Catalyst]] and the [[Inherent Aspect]].
+# Actions
 #### Main Actions:
 ##### It is Written, 1 AP
 - *Description.*

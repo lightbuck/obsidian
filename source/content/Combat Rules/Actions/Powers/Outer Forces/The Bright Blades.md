@@ -2,14 +2,18 @@
 
 --- 
 %% High melee DPS, self Damage %%
-#### Actions:
+# Special
+## Free Armament
+For choosing this Power you freely gain a [[Melee Armament]] with the [[Immutable Aspect]].
+# Actions
+#### Main Actions:
 ##### Broken Bones, 1 AP
 - *Description*
 - Effect: Target a Foe, deal 1d10 damage. For every AP spent on this action past 1 deal an extra 1d4 damage. If this action costs 4 AP it gains the [[Brutal Trait]].
 - [[Attack Trait|Attack]] [[Melee Trait|Melee]] [[Poly Trait|Poly]]
 ##### Hold on forever, 1 AP
 - *Description*
-- Effect: Any 1d4 you roll to deal damage on your next attack is increase it to 1d10, but you also take the result of **any** 1d10 of that attack as damage.
+- Effect: Any 1d4 you roll to deal damage on your next attack is increased to a 1d10 instead, but you also take the result of **any** 1d10 of that attack as damage.
 - [[Charge Trait|Charge]]
 ##### Down comes the night, 1 AP
 - *You sheath your weapon, blowing off any remaining heat.*
@@ -24,13 +28,13 @@
 ##### Undeniable Determination, 1 AP
 - *Description*
 - Condition: Your previous action had the [[Charge Trait]]
-- Effect: You don't take any self damage this turn. Lose a point of Health now, without triggering a Fight Forever Check. 
+- Effect: You don't take any self damage this turn, instead gain a stack of the [[Impacted Curse]] for every 7 self damage dealt, at the end of the turn.
 - [[Charge Trait|Charge]]
 ##### Reflected Slash, 1 AP
 - *Your previous attack leaves a shining afterimage that burns the eyes of a nearby Foe*
 - Condition: Your previous action had the [[Melee Trait]] and the [[Attack Trait]]
 - Effect: Target a Foe within line of sight of the target of the triggering action. They take 2d4 damage.
-- [[Attack Trait|Attack]] 
+- [[Hands Free Trait|Hands Free]]  [[Attack Trait|Attack]] 
 #####  Taking Back what's mine, 1 AP
 - *Description*
 - Condition: Your previous action had the [[Melee Trait]] and the [[Attack Trait]]

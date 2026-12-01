@@ -1,4 +1,7 @@
 A bane is a flaw a character may have, something that they struggle with. Banes give access to a an action with the [[Bane Trait]], which MUST be equipped %%a #PH term %% . Bane actions usually cost 1 AP and inflict some sort of negative effect on your character, but they also allow you to gain[[Drive]].
+
+# Mending a Bane
+Through Roleplay, a Character may develop to no longer have the negative characteristic that a Bane they have represents. Or they may have learned to not let it be a problem during a fight. When the GM determines so, they may remove the Bane from the Character.
 # Player moderation
 Banes are not meant to be ignored but they are meant to be a problem a character has to work around. The distinction is a fine line, so here is an example: A character has a bane which makes them unable to use the [[Mobile Trait]] on their actions, if the character however is a ranged based character and does not actually care about then they are ignoring the Bane. However the same Bane on a character that does need to move will be forced to make use of other types of movement, meaning they may plan to make use of things such as [[Drive#Drive Boost|Drive Boost]]. The latter is fine! 
 As a Game Master it is your duty to make so that the former example is not allowed, all of the pre made Banes are built around avoiding situations like that example. But talk to your players if you see them attempt to ignore Banes. Remind them that a Bane is something their character should actively struggle with and they are not just a way to earn more [[Drive]].

@@ -11,10 +11,14 @@
             "id": "47f72ab4afaca8db",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Combat Rules/Actions/Powers/Hereditary Magics/Xefor Magic.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Xefor Magic"
             }
           }
         ]
@@ -96,7 +100,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Combat Rules/Actions/Powers/Practiced Arts/Trajectory Divination.md",
+            "file": "Combat Rules/Actions/Powers/Hereditary Magics/Xefor Magic.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -153,32 +157,32 @@
   },
   "active": "47f72ab4afaca8db",
   "lastOpenFiles": [
-    "Combat Rules/Actions/Powers/Practiced Arts/Oracular Deadeye.md",
-    "Combat Rules/Statuses/Installs/Raging Install.md",
-    "Combat Rules/Actions/Powers/Practiced Arts/Trajectory Divination.md",
-    "Combat Rules/Actions/Techniques/Drive Techniques/Drive Techniques.md",
-    "Combat Rules/Actions/Techniques/Drive Techniques/Flirt Techniques.md",
-    "Combat Rules/Actions/Techniques/Drive Techniques/Rage Techniques.md",
-    "Combat Rules/Actions/Techniques/Drive Techniques/Path Finder Techniques.md",
-    "Combat Rules/Actions/Techniques/Drive Techniques/Venomous Techniques.md",
-    "Combat Rules/Actions/Techniques/Drive Techniques/Trapping Techniques.md",
-    "Combat Rules/Statuses/Blessing/Hidden Blessing.md",
-    "Combat Rules/Actions/Techniques/Basic Techniques/Ranged Armament Techniques.md",
-    "Combat Rules/Actions/Techniques/Basic Techniques/Area Armament Techniques.md",
-    "Combat Rules/Traits/Basic Traits/Brutal Trait.md",
-    "Combat Rules/Traits/Basic Traits/Crushing Trait.md",
-    "Combat Rules/Features/Armaments/Area Armament.md",
-    "Combat Rules/Features/Armaments/Ranged Armament.md",
-    "Balance Sheet.md",
-    "Combat Rules/Actions/Techniques/Techniques.md",
-    "Combat Rules/Actions/Powers/Practiced Arts/Flare Herald.md",
-    "Combat Rules/Actions/Powers/Practiced Arts/Active Exceed.md",
-    "Combat Rules/Actions/Powers/Powers.md",
-    "Combat Rules/Actions/Techniques/Basic Techniques/Melee Armament Techniques.md",
-    "Combat Rules/Traits/Basic Traits/Piercing Trait.md",
-    "Combat Rules/Actions/Techniques/Melee Armament Techniques.md",
-    "Combat Rules/Actions/Techniques/Ranged Armament Techniques.md",
-    "Combat Rules/Actions/Techniques/Juggler Techniques.md",
+    "Combat Rules/Features/Armaments/Armament Aspects/Undeniable Aspect.md",
+    "Combat Rules/Features/Armaments/Armament Aspects/Transforming Aspect.md",
+    "Combat Rules/Features/Armaments/Armament Aspects/Stunning Aspect.md",
+    "Combat Rules/Features/Armaments/Universal Armament.md",
+    "Combat Rules/Actions/Powers/Hereditary Magics/Xefor Magic.md",
+    "Combat Rules/Features/Armaments/Armament Aspects/Shattering Aspect.md",
+    "Combat Rules/Actions/Powers/Outer Forces/Bloodsten.md",
+    "Combat Rules/Actions/Powers/Outer Forces/Daemon In Machina.md",
+    "Combat Rules/Actions/Powers/Outer Forces/Daemonic Possession.md",
+    "Combat Rules/Actions/Powers/Outer Forces/Rouge Bud.md",
+    "Combat Rules/Actions/Powers/Outer Forces/The Bright Blades.md",
+    "Combat Rules/Features/Armaments/Melee Armament.md",
+    "Combat Rules/Features/Armaments/Armament Aspects/Immutable Aspect.md",
+    "Combat Rules/Features/Armaments/Armament Catalysts/Barrier Catalyst.md",
+    "Combat Rules/Features/Armaments/Defensive Armament.md",
+    "Combat Rules/Features/Armaments/Armament Catalysts/Armor Catalyst.md",
+    "Combat Rules/Features/Armaments/Armament Aspects/Combined Aspect.md",
+    "Combat Rules/Features/Banes/Arrogant Bane.md",
+    "Combat Rules/Features/Armaments/Armament Aspects/Inherent Aspect.md",
+    "Combat Rules/Actions/Powers/Hereditary Magics/Ravenki Magic.md",
+    "Combat Rules/Actions/Powers/Hereditary Magics/Resono Magic.md",
+    "Combat Rules/Features/Armaments/Vehicle Armament.md",
+    "Combat Rules/Features/Armaments/Armament Catalysts/Flying Catalyst.md",
+    "Combat Rules/Features/Armaments/Armament Catalysts/Leaping Catalyst.md",
+    "Combat Rules/Actions/Powers/Hereditary Magics/Alkean Magic.md",
+    "Character Building Rules.md",
     "Combat Rules/Features/Roles/Merits"
   ]
 }

@@ -1,0 +1,1 @@
+This Armament cannot gain any more [[Aspects]] and [[Catalysts]]

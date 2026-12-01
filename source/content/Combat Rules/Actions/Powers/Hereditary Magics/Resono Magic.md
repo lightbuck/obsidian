@@ -4,7 +4,11 @@
 %%Life Stealer, Healer, self sacrificer%%
 [[Skills]]:
 - 
-#### Actions:
+# Special
+## Free Armament
+For choosing this Power you freely gain a [[Melee Armament]] with the [[Inherent Aspect]].
+# Actions
+#### Main Actions:
 ##### **You're gonna go far**, 1 AP
 - *You lend some of your lifeforce to an ally, bolstering them*
 - Effect: Target an ally adjacent to you, both you and the Ally gain 1d8 Stamina and an extra 1d10 for every stack of [[Drive]] either of you have. 

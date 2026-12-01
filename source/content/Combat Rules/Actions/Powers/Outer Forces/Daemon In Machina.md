@@ -4,7 +4,11 @@
 [[Skills]]:
 - #PH
 
-#### Actions:
+# Special
+## Free Armament
+For choosing this Power you freely gain a [[Melee Armament]] with the [[Combined Aspect]].
+# Actions
+#### Main Actions:
 ##### As Brave as a Lion, 1 AP
 - *Description*
 - Effect: Target a Foe, deal 1d6 damage.
@@ -57,8 +61,8 @@
 ##### Daemonic Shot, 1 AP
 - *Description*
 - Condition: You have 36 stacks of [[Spirit Energy Blessing|Spirit Energy]]
-- Effect: Target a Foes that you can see, deal 3d6 damage.
-- [[Ranged Trait|Ranged]] [[Attack Trait|Attack]] [[Spirit Trait|Spirit(-36)]] [[Piercing Trait|Piercing]] [[Consumed Trait|Consumed]]
+- Effect: Target a Foe that you can see, deal 3d6 damage.
+- [[Multi Trait|Multi(Ranged,Melee)]] [[Spirit Trait|Spirit(-36)]] [[Piercing Trait|Piercing]] [[Consumed Trait|Consumed]]
 ##### Double Down, 1 AP
 - *Description*
 - Condition: You have 18 stacks of [[Spirit Energy Blessing|Spirit Energy]]

@@ -6,7 +6,12 @@
 	You change the shape of your Bloodsten Prosthetic
 - Flex (Choose) +2
 - Finesse (Choose) +2
-#### Actions:
+# Special
+## Free Armament
+For choosing this Power you freely gain a [[Melee Armament]] and with the [[Inherent Aspect]] and the [[Immutable Aspect]].
+
+# Actions
+#### Main Actions:
 ##### Cymbal, 1 AP
 - *You shape your Bloodsten prosthetic into a defensive form, aiming to protect yourself, such as a shield or a piece of armor.*
 - Effect: Gain the [[Forged Install|Forging(Cymbal) Condition]], then, roll your recovery die.

@@ -8,7 +8,11 @@
 - Manifest (Shape Sculpt) +2
 	You temporarily shift your body in a minor way.
 - Flex (Choose) +2
-#### Actions:
+# Special
+## Free Armament
+For choosing this Power you transform your [[Universal Armament]] to a [[Melee Armament]] with the [[Stunning Aspect]], [[Inherent Aspect]] and the [[Immutable Aspect]]. 
+# Actions
+#### Main Actions:
 ##### Born below, 2 AP
 - *You invigorate yourself*
 - Effect: Gain 1d6 stacks of the [[Magmania Blessing]]
