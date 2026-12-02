@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Combat Rules/Actions/Powers/Hereditary Magics/Xefor Magic.md",
+                "file": "Our Magical Anatomy.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Xefor Magic"
+              "title": "Our Magical Anatomy"
             }
           }
         ]
@@ -100,7 +100,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Combat Rules/Actions/Powers/Hereditary Magics/Xefor Magic.md",
+            "file": "Our Magical Anatomy.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -157,11 +157,15 @@
   },
   "active": "47f72ab4afaca8db",
   "lastOpenFiles": [
+    "Lore/The Galaxy of Starsilk.md",
+    "Our Magical Anatomy.md",
+    "Roleplay Rules/Items.md",
+    "Lore",
+    "Combat Rules/Actions/Powers/Hereditary Magics/Xefor Magic.md",
     "Combat Rules/Features/Armaments/Armament Aspects/Undeniable Aspect.md",
     "Combat Rules/Features/Armaments/Armament Aspects/Transforming Aspect.md",
     "Combat Rules/Features/Armaments/Armament Aspects/Stunning Aspect.md",
     "Combat Rules/Features/Armaments/Universal Armament.md",
-    "Combat Rules/Actions/Powers/Hereditary Magics/Xefor Magic.md",
     "Combat Rules/Features/Armaments/Armament Aspects/Shattering Aspect.md",
     "Combat Rules/Actions/Powers/Outer Forces/Bloodsten.md",
     "Combat Rules/Actions/Powers/Outer Forces/Daemon In Machina.md",
@@ -180,9 +184,6 @@
     "Combat Rules/Actions/Powers/Hereditary Magics/Resono Magic.md",
     "Combat Rules/Features/Armaments/Vehicle Armament.md",
     "Combat Rules/Features/Armaments/Armament Catalysts/Flying Catalyst.md",
-    "Combat Rules/Features/Armaments/Armament Catalysts/Leaping Catalyst.md",
-    "Combat Rules/Actions/Powers/Hereditary Magics/Alkean Magic.md",
-    "Character Building Rules.md",
     "Combat Rules/Features/Roles/Merits"
   ]
 }
