@@ -21,8 +21,8 @@ For choosing this Power you freely gain a [[Melee Armament]] with the [[Immutabl
 - [[Attack Trait|Attack]] [[Melee Trait|Melee]] [[Fling Trait|Fling(1)]] [[Consumed Trait|Consumed]]
 ##### Flashbang Summersault 1 AP
 - *Description
-- Effect: Take a Move Action, passing through spaces occupied by your Foes, that ends in a space adjacent to a Foe. The Foe takes an extra 1d4 damage from your next attack.
-- [[Move Trait|Move]]
+- Effect: Move a line by your speed, passing through spaces occupied by your Foes, that ends in a space adjacent to a Foe. The Foe takes an extra 1d4 damage from your next attack.
+- [[Move Trait|Move]] [[Charge Trait|Charge]]
 
 #### Combo Actions: 
 ##### Undeniable Determination, 1 AP
