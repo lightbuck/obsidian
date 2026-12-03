@@ -1,2 +1,2 @@
 This Armament is a construct of Spirit Energy.
-You may not swap to it normally, instead you will need a specific action to summon it.
+You may not swap to it normally, instead you will need a specific action to summon it. Additionally half of the [[Damage Types Prototype#Physical Damage|Physical Damage]] it deals is converted into [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]].

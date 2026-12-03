@@ -12,7 +12,10 @@
 - Manifest (Project Etru) +3
 	You channel Etru, the psychical side of Spirit Energy, and make a glowing purple floating image.
 # Special
-## Paths:
+## Spirit Energy Whisps
+ Spirit Energy Whisps are Characters with a token that occupy one space and don't move nor block movement. If another character moves in their space remove the Whisp.
+ All Alkean characters, characters with the [[Daemonic Possession]] Power and characters with the [[Daemon In Machina]] Power may gain 12 stacks of the [[Spirit Energy Blessing]] if they enter a Whisp's Space. 
+## Paths
 Most Alkeans follow tradition and learn to create bone constructs in the shape of animals. But in the modern era some Alkeans have began making constructs in the shape of low tech weapons. These two traditions are respectively referred to as 'the path of the ancients' and 'the path of the schismatics'. 
 When gaining this Power choose a path, you may learn actions from that path alongside your normal selection of actions. You also gain a special Armament when choosing a Path.
 To choose another path you must gain this Power again.
@@ -37,7 +40,7 @@ Gain a [[Companion Armament]] with two Catalysts of your choice from its normal 
 - [[Mobile Trait|Mobile]] [[Spirit Trait|Spirit (-4)]]
 ##### Wrathful Spirits, 1 AP
 - *You summon bone bullets, coat your weapon with sharpened bone fragments or empower your weapons in some other way Using Spirit Energy.*
-- Effect: Your next attack gains +1d6 damage. Add an extra +1d4 damage for every extra AP spent on this action, and an extra -1 to the [[Spirit Trait]] of this action.
+- Effect: Your next attack gains +1d6 [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]]. Add an extra +1d4 [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]] for every extra AP spent on this action, and add an extra -1 to the [[Spirit Trait]] of this action.
 - [[Charge Trait|Charge]] [[Spirit Trait|Spirit (-4)]] [[Poly Trait|Poly]]
 #### Combo Actions:
 ##### Twist the bone knife, 1 AP
@@ -54,7 +57,7 @@ Gain a [[Companion Armament]] with two Catalysts of your choice from its normal 
 - [[Charge Trait|Charge]] 
 ##### From the Spirits with Love, 2 AP
 - *You spend all the Spirit Energy you have accumulated to summon a massive bone blade that thrusts forward.*
-- Effect: Target a line starting from you of width 4, its length is determined by the amount of stacks of [[Spirit Energy Blessing]] spent by this action. All Characters in the Area take 1d4 damage +1d4 extra damage for every 5 stacks spent. Additionally If you spend more than 20 stacks you may target a second Line like the first one.
+- Effect: Target a line starting from you of width 4, its length is determined by the amount of stacks of [[Spirit Energy Blessing]] spent by this action. All Characters in the Area take 1d4 damage and an extra 1d4 [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]] for every 5 stacks spent. Additionally If you spend more than 20 stacks you may target a second Line like the first one.
 - [[Attack Trait|Attack]] [[Area Trait|Area]] [[Hands Free Trait|Hands Free]] [[Spirit Trait|Spirit (-All)]]
 ##### Combat Communion, 3 AP
 - *You focus completely on absorbing nearby spirit energy from the battlefield.*
@@ -62,17 +65,22 @@ Gain a [[Companion Armament]] with two Catalysts of your choice from its normal 
 - [[Charge Trait|Charge]] [[Immobile Trait|Immobile]]
 ##### Dance of the dead, 3 AP
 - *You make all spirit energy.*
-- Effect: For the rest of this scene, the first time each Foe takes damage, the GM must place a token in an adjacent space to them that represents a Whisp of Spirit Energy. All Alkean characters, characters with the [[Daemonic Possession]] Power and characters with the [[Daemon In Machina]] Power may gain 12 stacks of the [[Spirit Energy Blessing]] if they enter a space where a whisp is present. If other characters enter the space remove the Whisp.
+- Effect: For the rest of this scene, the first time each Foe takes damage, the GM must place a token in an adjacent space to them that represents a Whisp of Spirit Energy.
 - [[Charge Trait|Charge]] [[Immobile Trait|Immobile]]
 #### Combo Actions:
-##### Ain't afraid of no Spirits, 1 AP
+##### Ain't afraid of no Spirits, 2 AP
 - *You redirect spirit energy to flow around you in a chaotic manner.*
-- Condition: Your last action spent [[Spirit Energy Blessing]].
-- Effect: Target a radius around you, deal 1d4 damage for every stack of the [[Spirit Energy Blessing]] spent by the triggering action up to 4d4. Push all Foes 1 space away.
+- Condition: Your last action dealt [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]].
+- Effect: Add to the board a Spirit Energy Whisp in a space adjacent to each Character you dealt [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]] to with the Triggering Action.
+- [[Charge Trait|Charge]]
+##### Move on, 1 AP
+- *You redirect spirit energy to flow around you in a chaotic manner.*
+- Condition: Your last action spent [[Spirit Energy Blessing]] or dealt [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]].
+- Effect: Target a radius around you, deal 1d4 [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]] for every stack of the [[Spirit Energy Blessing]] spent by the triggering action up to 4d4. Push all Foes 1 space away.
 - [[Attack Trait|Attack]] [[Area Trait|Area]] [[Hands Free Trait|Hands Free]]
 ##### Death Begets Death, 2 AP
 - *You collect the Spirit Energy of a foe you just harmed.*
-- Condition: Your last action knocked dealt damage to a Foe's Health.
+- Condition: Your last action knocked dealt damage to a Foe's Health or dealt [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]].
 - Effect: Gain 1d6 [[Spirit Energy Blessing]] and an extra 1d6 for every point of Health that Foe has missing.
 - [[Charge Trait|Charge]]
 #### Drive Actions

@@ -11,23 +11,23 @@ For choosing this Power you freely gain a [[Melee Armament]] with the [[Inherent
 #### Main Actions:
 ##### **You're gonna go far**, 1 AP
 - *You lend some of your lifeforce to an ally, bolstering them*
-- Effect: Target an ally adjacent to you, both you and the Ally gain 1d8 Stamina and an extra 1d10 for every stack of [[Drive]] either of you have. 
+- Effect: Target an ally adjacent to you, both you and the Ally gain 1d8 Stamina and of you may remove 1 stack of a Curse.
 - [[Step Trait|Step(3)]] [[Aid Trait|Aid]]
 ##### **Hand in Hand**, 2 AP
 - *You link two of your allies' Life Forces together.*
-- Effect: Target an Ally adjacent to you, that is at Maximum Stamina. Both of you gain a stack of [[Drive]]
+- Effect: Target two Allies adjacent to you or Yourself and an Ally, who are currently Afflicted by a Hex that they both have. Remove all stacks of that Hex.
 - [[Step Trait|Step(3)]] [[Aid Trait|Aid]]
-##### **Everybody in the world**, 3 AP
+##### **Everybody in the world**, 2 AP
 - *Link together yourself and as many allies as possible.*
-- Effect: 
-- [[Step Trait|Step(3)]] [[Aid Trait|Aid]]
+- Effect: Target all Allies adjacent to you. Your next action that targets Allies may choose its targets from this Action's Targets instead. This effect ends at at the end of your next turn. Alterinatevely you may spend 1 AP on this action if its normal effect is ongoing to extend the duration of the Effect one round.
+- [[Step Trait|Step(7)]] [[Charge Trait|Charge]]
 ###### Life, 6 AP
 - *You weave together a web of all your allies, the connection forms an loop that exponentially empowers all of you.*
 
 #### Combo Actions:
 ##### **Got em where I want em now**, 2 AP
 - *You grab an opponent by the life force and paralyze them* 
-- Condition: 
+- Condition: Your previous action dealt [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]].
 - Effect: 
 - [[Step Trait|Step(3)]] [[Aid Trait|Aid]]
 ##### **What you get**, 1 AP

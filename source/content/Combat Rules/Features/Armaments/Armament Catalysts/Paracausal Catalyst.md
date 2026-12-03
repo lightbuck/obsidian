@@ -1,0 +1,1 @@
+All final Physical Damage dealt by this Armament becomes [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]].
