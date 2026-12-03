@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Roleplay Rules/Items.md",
+                "file": "Lore/The Galaxy of Starsilk.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Items"
+              "title": "The Galaxy of Starsilk"
             }
           }
         ]
@@ -188,6 +188,9 @@
   },
   "active": "fc4eeccadec40a9f",
   "lastOpenFiles": [
+    "Lore/Our Magical Anatomy.md",
+    "Lore/The Galaxy of Starsilk.md",
+    "Roleplay Rules/Items.md",
     "Combat Rules/Actions/Powers/Outer Forces/The Bright Blades.md",
     "Combat Rules/Actions/Powers/Practiced Arts/Active Exceed.md",
     "Combat Rules/Actions/Powers/Practiced Arts/Astracentrism.md",
@@ -211,9 +214,6 @@
     "Combat Rules/Ranges.md",
     "Combat Rules/Actions/Powers/Zodiac Magics/Vampirism.md",
     "Combat Rules/Actions/Powers/Zodiac Magics/The Storm Hook.md",
-    "Combat Rules/Actions/Powers/Zodiac Magics/The Phoenix Talon.md",
-    "Combat Rules/Actions/Powers/Zodiac Magics/The Comet Chain.md",
-    "Combat Rules/Actions/Powers/Zodiac Magics/Static.md",
     "Combat Rules/Actions/Techniques/Drive Techniques",
     "Combat Rules/Actions/Techniques/Independent Techniques",
     "Combat Rules/Actions/Techniques/Combined Techniques",
