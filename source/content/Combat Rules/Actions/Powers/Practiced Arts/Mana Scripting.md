@@ -55,7 +55,7 @@ The school of Evocation revolves around summoning matter.
 ##### Frozen Field, 2 AP
 - *You freeze the floor ahead of your*
 - Condition: Your previous action had the [[Charge Trait]]
-- Effect: Target a Radius of 4 spaces, Foes within the targeted spaces gain the [[Immobilized Hex]]. Afterward, the targeted area remains until its area is overlapped by another [[Area Trait|Area]] Action. Characters taking a move action within the Area gain the [[Impacted Curse]]. Additionally you gain 1d8 stacks of the [[Execution Hex]].
+- Effect: Target a Radius of 4 spaces, Foes within the targeted spaces gain the [[Immobilized Curse]]. Afterward, the targeted area remains until its area is overlapped by another [[Area Trait|Area]] Action. Characters taking a move action within the Area gain the [[Impacted Curse]]. Additionally you gain 1d8 stacks of the [[Execution Hex]].
 - [[Area Trait|Area]]
 ### School of the Glyphant
 The school of the Glyphant revolves around the usage of Glyphs, usually the holographic symbol of a Spell made out of the Mana used to cast it, except to use them for visual magics, temporary barriers and to exert kinetic force. 

@@ -1,0 +1,1 @@
+Your movement speed is reduced by the amount of stacks of this Hex.
