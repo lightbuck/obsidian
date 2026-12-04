@@ -6,42 +6,69 @@
 - 
 # Special
 ## Free Armament
-For choosing this Power you freely gain a [[Melee Armament]] with the [[Inherent Aspect]].
+For choosing this Power you freely gain a [[Melee Armament]] with the [[Inherent Aspect]] and the [[Paracausal Aspect]].
 # Actions
 #### Main Actions:
 ##### You're gonna go far, 1 AP
 - *You lend some of your lifeforce to an ally, bolstering them*
-- Effect: Target an ally adjacent to you, you may remove 1 stack of a Curse from either the Target or you.
+- Effect: Target yourself or an ally adjacent to you, you may remove 1 stack of a Curse or all stacks of a Hex from the Target.
 - [[Step Trait|Step(3)]] [[Aid Trait|Aid]]
 ##### Hand in Hand, 2 AP
 - *You link two of your allies' Life Forces together.*
-- Effect: Target two Allies adjacent to you or Yourself and an Ally, who are currently Afflicted by a Hex that they both have. Remove all stacks of that Hex.
+- Effect: Target two Allies adjacent to you, or Yourself and an Ally, who are currently Afflicted by a Hex that they both have. Remove all stacks of that Hex.
 - [[Step Trait|Step(3)]] [[Aid Trait|Aid]]
-##### Everybody in the world, 2 AP
+##### That's what you get, 1 AP
+- *You sacrifice some of your energy to empower an Ally.*
+- Effect: Target an Alliy adjacent to you, talk self damage equal to the value of your Recovery Die. Choose one of the following benefits to give to your Ally:
+	- +1d6 Stacks of the [[Energized Blessing]] 
+	- +1d6 Stacks of the [[Boosted Blessing]] 
+	- The [[Warded Blessing]]
+	- The [[Shielded Blessing]]
+- [[Step Trait|Step(3)]] [[Charge Trait|Charge]]
+##### Everybody in the world, 3 AP
 - *Link together yourself and as many allies as possible.*
-- Effect: Target all Allies adjacent to you. Your next action that targets Allies may choose its targets from this Action's Targets instead. This effect ends at at the end of your next turn. Alternatively you may spend 1 AP on this action if its normal effect is ongoing to extend the duration of the Effect one round.
+- Effect: Target all Allies adjacent to you. These Targets always count as adjacent to you for Actions from [[Resono Magic]]. This effect lasts until you take damage to your Health or if you take self damage. Any time any of these Targets take [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]] you also take an equal amount of [[Damage Types Prototype#False Damage|False Damage]], but only Once for the Attack that dealt that damage.
 - [[Step Trait|Step(7)]] [[Charge Trait|Charge]]
+##### Got a Feeling, 1 AP
+- *You expose an Ally's life force, empowering their attacks but maknig them exposed.*
+- Effect: Target yourself or an ally adjacent to you. The Target's next [[Melee Trait|Melee]] [[Attack Trait|Attack]] deals double the [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]] it would normally deal. You also gain 1d6 stacks of the [[Weakened Hex]] after taking that action.
+- [[Step Trait|Step(3)]] [[Charge Trait|Charge]]
 
 #### Combo Actions:
-##### Got em where I want em now, 2 AP
+##### Got your tongue, 2 AP
 - *You grab an opponent by the life force and paralyze them* 
 - Condition: Your previous action dealt [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]].
-- Effect: Target an adjacent Foe, both you and the Foe gain the [[Vulnerable Curse]]. If either of you lose it so does the other.
+- Effect: Target one of the Foes damaged by your previous action, both you and the Foe gain the [[Vulnerable Curse]]. If either of you lose it so does the other.
 - [[Step Trait|Step(3)]] [[Afflict Trait|Afflict]]
-##### What you get, 1 AP
+##### Out of the bag, 1 AP
 - *After injuring a foe you transfer a negative condition from yourself to them*
 - Condition: Your previous action dealt [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]].
 - Effect: Target one Foe that was Targeted by the triggering action, transfer from yourself all stacks of a Hex or one stack of a Curse to the Target. 
 - [[Step Trait|Step(3)]] [[Afflict Trait|Afflict]]
-##### I get this Feeling, 2 AP
-- *You bolster your allies*
+##### Like Herding Humans, 2 AP
+- *You connect to your allies, sharing the benefits of a magical effect you are making use of.*
 - Condition: Your previous action had the [[Charge Trait]].
-- Effect: Target any amount of adjacent allies, copy a Blessing and half of its stacks to the targeted Allies.
+- Effect: Target any amount of adjacent allies, copy a Blessing you have and half of its stacks to the targeted Allies.
+- [[Step Trait|Step(3)]] [[Aid Trait|Aid]]
+##### Copycat, 1 AP
+- *You tap an Ally's Life Force, mimicking a magical effect they are making use of.*
+- Condition: Your previous action targeted at least one Ally.
+- Effect: Copy a Blessing and all of its stacks from one Ally you Targeted with your previous action to yourself. The Blessing in question must have been granted by a Power.
 - [[Step Trait|Step(3)]] [[Aid Trait|Aid]]
 
 #### Drive Actions
 ##### Before I come Undone, R
 - *After you take damage you physically pull on your connection with an ally to move closer to them*
+- Effect: Convert all the damage you would have taken from an incoming attack [[Damage Types Prototype#False Damage|False Damage]]. Then move to an space adjacent to an adjacent Ally.
+- [[Driven Trait|Driven]] [[Counter Trait|Counter]] 
+##### Come Closer
+- *You link your life force with an Ally's.*
+- Effect: Target an adjacent Ally, until the end of the Round they count as Adjacent to you for any actions from [[Resono Magic]]. Any time the Target takes [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]] you also take an equal amount of [[Damage Types Prototype#False Damage|False Damage]].
+- [[Driven Trait|Driven]] [[Parallel Trait|Parallel]]
+##### Through the roof
+- *You wriggle and flip in the air to ensure you always land on your feet.*
+- Effect: When you Fall or otherwise incur Forced Movement, you reduce any damage you would take from that movement by 9 before applying any other effect that reduces damage. If you take no damage you may take a move action. 
+- [[Driven Trait|Driven]] [[Counter Trait|Counter]]
 ##### **Life**
 - *You weave together a web of all your allies, the connection forms an loop that exponentially empowers all of you.*
 - Effect:

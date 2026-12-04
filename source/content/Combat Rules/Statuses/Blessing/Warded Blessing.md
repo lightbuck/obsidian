@@ -1,0 +1,1 @@
+The next time you take Paracausal Damage remove any stacks of this Blessing, reduce that Paracausal Damage to 0.

@@ -1,0 +1,1 @@
+The next time you take Physical Damage remove any stacks of this Blessing, reduce that Physical Damage to 0.
