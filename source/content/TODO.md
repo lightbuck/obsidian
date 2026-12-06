@@ -1,0 +1,7 @@
+- [ ] Allot Skills
+- [ ] Establish Rules for Gaining Armaments
+- [ ] Implement Paracausal Damage
+- [ ] Trim Boons
+- [ ] Design New Boons
+- [ ] Type up lore
+- [ ] Character Building Rules

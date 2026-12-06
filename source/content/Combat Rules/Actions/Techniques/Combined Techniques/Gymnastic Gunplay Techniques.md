@@ -21,7 +21,7 @@ Recommended Armaments: a [[Ranged Armament]] with a [[Melee Armament]] and eithe
 ##### Recoiling Flip, 1 AP
 - *You shoot a Foe*
 - Condition: your last action had the [[Ranged Trait]] and the [[Attack Trait]]
-- Effect: Move in a line up to your speed, in the opposite direction of the Triggering Action's Target. Alternatively you may move in that direction with half your speed while moving half your speed upward. If you were adjacent to the Target when you took this action, they gain 1 stack of the [[Impacted Curse]] if they didn't have any.
+- Effect: Move in a line up to your speed, Away from the Triggering Action's Target. Alternatively you may move in that direction with half your speed while moving half your speed upward. If you were adjacent to the Target when you took this action, they gain 1 stack of the [[Impacted Curse]] if they didn't have any.
 - [[Move Trait|Move]] [[Defend Trait|Defend]] [[Afflict Trait|Afflict]]
 ##### Unorthodox Reload, 1 AP
 - *You reload your armament while smacking your foe.*

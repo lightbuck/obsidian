@@ -8,8 +8,7 @@
 - Finesse (Choose) +2
 # Special
 ## Free Armament
-For choosing this Power you freely gain a [[Melee Armament]] and with the [[Inherent Aspect]] and the [[Immutable Aspect]].
-
+For choosing this Power you freely gain a [[Melee Armament]] with the [[Inherent Aspect]] and the [[Immutable Aspect]].
 # Actions
 #### Main Actions:
 ##### Cymbal, 1 AP

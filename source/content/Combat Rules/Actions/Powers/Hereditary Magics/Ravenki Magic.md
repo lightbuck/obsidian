@@ -8,42 +8,25 @@
 - "Work with Name"
 # Special
 ## Free Armament
-For choosing this Power you freely gain a [[Vehicle Armament]] with the [[Flying Catalyst]] and the [[Inherent Aspect]].
+For choosing this Power you freely gain a [[Vehicle Armament]] with the [[Flying Catalyst]], the [[Inherent Aspect]] and the [[Immutable Aspect]].
 # Actions
 #### Main Actions:
-##### It is Written, 1 AP
+##### Fated and Furious, 1 AP
 - *Description.*
-- Effect: Target either one Ally or yourself, grant them an effect from the following: 
-	- You gain +3 Speed
-	- When you Attack deal 1d6 [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]] to one Foe targeted by that Attack 
-	- You gain +1d6 to any Stamina Gained
-	- Increase all Areas targeted by your Actions by one
-	The effect lasts until the end of the Round
-- [[Charge Trait|Charge]] [[Aid Trait|Aid]]
+- Effect: All Characters on the Battlefield other than Yourself take a point of [[Damage Types Prototype#True Damage|True Damage]] the next time they take damage, until the end of the Round.
+- [[Afflict Trait|Afflict]] [[Consumed Trait|Consumed]]
 ##### Single minded destiny, 2 AP
 - *Description.*
-- Effect: Target either one Ally or yourself, grant them one effect from the following: 
-	- +3 Stamina every time you use an Action
-	- Half of the damage you deal is gained as Stamina
-	- When you Attack deal 2d6 [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]] to one Foe targeted by that Attack 
-	- Increase all Areas targeted by your Actions by one
-	Then choose one of the following effects that the target also gains: 
-	- You can only voluntarily move with the universal Move Action
-	- You cannot be targeted by Aid Actions
-	- Any time you roll damage you must roll twice and pick the worse result
-	- You cannot gain Blessings
-	- All Rolls that deal Physical Damage are halved
-	- All Rolls that deal [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]] are halved
-	The effects last until the end of the Round.
-- [[Charge Trait|Charge]] [[Afflict Trait|Afflict]] [[Aid Trait|Aid]]
+- Effect: Target an Ally, during their next turn, the base AP Cost of all actions they have Prepared is doubled, they gain 4 points of [[Adrenaline]].
+- [[Charge Trait|Charge]] [[Afflict Trait|Afflict]]
 ##### Reveal Potential, 2 AP
 - *Description.*
 - Effect: Target an Ally that currently has an Install. That Install gains one effect from the following:
 	- You gain +5 Speed
-	- When you Attack deal 2d8 [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]] to one Foe targeted by that Attack 
+	- When you Attack deal an extra +2d8 [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]] to one Foe targeted by that Attack 
 	- You gain +2d6 to any Stamina Gained
 	- Increase all Areas targeted by your Actions by two
-	The effect is removed when the Ally loses that Install.
+	The effect is removed at the end of the Scene.
 - [[Charge Trait|Charge]] [[Aid Trait|Aid]]
 ##### Impossible Flight, 1 AP
 - *Description.*
@@ -55,20 +38,20 @@ For choosing this Power you freely gain a [[Vehicle Armament]] with the [[Flying
 - Condition: Your previous Action had the [[Attack Trait]]
 - Effect: Target all Allies within a radius of 2, all Targets gain 1d6 stacks of the [[Energized Blessing]].
 - [[Traits]]
-##### Fly Together, 3 AP
+##### Fly Together, 1 AP
 - *Description.*
 - Condition: Your previous action made an Ally gain a Blessing
-- Effect: Target the same Allies as your previous action, excluding yourself. They gain 1 stack of [[Adrenaline]].
-- [[Traits]]
+- Effect: Target that Ally, the next time you move the Target may choose to maintain their relative position to you. If they do so, they will act earlier next Round #PH
+- [[Charge Trait|Charge]]
 ##### Fly at Dawn, 1 AP
 - *Description.*
-- Condition: Your previous action had the [[Aid Trait]]
+- Condition: Your previous action had the [[Aid Trait]] or the [[Charge Trait]].
 - Effect: Move in a line up to your speed twice. Allies adjacent to you when you begin this movement gain 1d6 stacks of the [[Energized Blessing]].
 - [[Traits]]
 ##### Fated Kickstart, 2 AP
 - *Description.*
 - Condition: Your previous action did not have the [[Aid Trait]]
-- Effect: Target a Character, they gain 2 stacks of Adrenaline. The next time that character takes damage to their Health increase that damage by 2.
+- Effect: Target a Character, they gain 2 points of [[Adrenaline]]. The next time that character takes damage to their Health increase that damage by 2.
 - [[Traits]]
 #### Drive Actions: 
 ##### Wing Flap

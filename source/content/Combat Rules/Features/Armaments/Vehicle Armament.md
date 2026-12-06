@@ -4,3 +4,4 @@ Add the [[Vehicle Trait]] to up to three actions you have Prepared.
 # Catalysts
 - [[Flying Catalyst]]
 - [[Leaping Catalyst]]
+- [[Armor Catalyst]]

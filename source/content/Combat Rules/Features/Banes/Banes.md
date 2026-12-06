@@ -1,4 +1,4 @@
-A bane is a flaw a character may have, something that they struggle with. Banes give access to a an action with the [[Bane Trait]], which MUST be equipped %%a #PH term %% . Bane actions usually cost 1 AP and inflict some sort of negative effect on your character, but they also allow you to gain[[Drive]].
+A bane is a flaw a character may have, something that they struggle with. Banes give access to a an action with the [[Bane Trait]], which MUST be Prepared . Bane actions usually cost 1 AP and inflict some sort of negative effect on your character, but they also allow you to gain[[Drive]].
 
 # Mending a Bane
 Through Roleplay, a Character may develop to no longer have the negative characteristic that a Bane they have represents. Or they may have learned to not let it be a problem during a fight. When the GM determines so, they may remove the Bane from the Character.
@@ -18,5 +18,5 @@ Examples of effects which are too negative:
 A bane that makes a Foe immediately gain [[Adrenaline]] is too strong ! but a bane that afflicts you with the [[Hunted Curse]] is acceptable!
 
 **Other Considerations**
-Effects such as a reduction to damage dealt do not affect suport based characters, meaning that the bane doesn't exist for them. So they should be paired along side Banes that reduce support capabilities, use the [[Weakened Hex]]! But also remember the earlier section on player moderation.
+Effects such as a reduction to damage dealt do not affect support based characters, meaning that the bane doesn't exist for them. So they should be paired along side Banes that reduce support capabilities, use the [[Weakened Hex]]! But also remember the earlier section on player moderation.
 Bane actions with a higher cost than 1 AP may have smaller effects! But remember that Bane Actions cannot have their AP cost reduced.

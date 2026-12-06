@@ -50,7 +50,7 @@
 #### Drive Actions:
 ##### Garden in the Rain
 - *You release your in a protective fashion, pushing away your foes.*
-- Effect: Take no damage from an attack that is targeting you. (After resolving that action) Move all adjacent foes 3 spaces in the opposite direction of you.
+- Effect: Take no damage from an attack that is targeting you. (After resolving that action) Move all adjacent foes 3 spaces away from you.
 - [[Driven Trait|Driven]] [[Counter Trait|Counter]]
 ##### Prospero's Speech
 - *The storm crackles around you, forcing your Foes to remain in place.*

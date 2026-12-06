@@ -59,7 +59,7 @@ Physically speaking Werewolves are still largely humanoid in appearance, althoug
 - Effect: Target a Foe, deal 3d12 damage.
 - [[Attack Trait|Attack]] [[Melee Trait|Melee]] [[Consumed Trait|Consumed]] [[Brutal Trait|Brutal]]
 ##### Bite at the air, 1 AP
-- *You menacingly bite and bark in the direction of a foe.*
+- *You menacingly snap at the air to scare a foe.*
 - Condition: You have the [[Lycan Install]]
 - Effect: Target a Foe that you can see, if they don't have the [[Hunted Curse]] they gain it, otherwise they take 1d6 damage.
 - [[Attack Trait|Attack]] [[Mental Trait|Mental]]

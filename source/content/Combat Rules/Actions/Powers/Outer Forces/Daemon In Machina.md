@@ -31,7 +31,7 @@ For choosing this Power you freely gain a [[Melee Armament]] with the [[Combined
 ##### Cleansing Blade, 1 AP
 - *Description*
 - Condition: You have a Blessing other than the [[Spirit Energy Blessing]] or [[Adrenaline]]
-- Effect: Remove all stacks of a Blessing other than the [[Spirit Energy Blessing]], gain 6 [[Spirit Energy Blessing|Spirit Energy]]. Alternatively remove all stacks of [[Adrenaline]] and gain 12 [[Spirit Energy Blessing|Spirit Energy]] per stack removed. 
+- Effect: Remove all stacks of a Blessing other than the [[Spirit Energy Blessing]], gain 6 [[Spirit Energy Blessing|Spirit Energy]]. Alternatively remove all points of [[Adrenaline]] and gain 12 [[Spirit Energy Blessing|Spirit Energy]] per stack removed. 
 - [[Charge Trait|Charge]]
 ##### Fated Ring, 1 AP
 - *Description*

@@ -7,7 +7,10 @@
 	You are resistant to heat
 - Manifest (Phoenix Talon) +3
 	You summon the flames of the Phoenix Talon
-#### Actions:
+# Special
+## Free Armament
+# Actions
+#### Main Actions:
 ##### Heart Afire, 2 AP
 - *You open your palms and unleash a wave of fire*
 - Effect: Target a Cone angled from you of 3 spaces, deal 1d6 damage to all Characters within it.

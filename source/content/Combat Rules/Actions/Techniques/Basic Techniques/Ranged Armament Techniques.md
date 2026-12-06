@@ -25,7 +25,7 @@
 - [[Attack Trait|Attack]] [[Ranged Trait|Ranged]] [[Mobile Trait|Mobile]]
 ##### Disengaging Shot, 1 AP
 - *You shoot a Foe*
-- Effect: Target a Foe that's adjacent to you, deal 1d6 damage to them and take a move action in a line, in the opposite direction of them. 
+- Effect: Target a Foe that's adjacent to you, deal 1d6 damage to them and take a move action in a line, Away from them. 
 - [[Attack Trait|Attack]] [[Ranged Trait|Ranged]] [[Move Trait|Move]]
 ##### Opening Shot, 2 AP
 - *You shoot a Foe, opening them up for further attacks*

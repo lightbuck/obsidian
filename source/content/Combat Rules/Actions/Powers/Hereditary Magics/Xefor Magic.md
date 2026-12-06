@@ -1,4 +1,4 @@
-*The Xefor are born of the magma rivers of their home world Estrar I, whose magic allows them to reshape their bodies in a protracted process colloquially called reforging. Xefor broadly split in two groups, waybound and homebound. The former are the Xefor who travel the galaxy, the latter are the Xefor who remain on their home world. These two groups prefer radically different body types, the skybound Xefor prefer taller and stronger forms, while the homebound Xefor prefer smaller and sturdier forms. That said, regardless of body type Xefor are always resistant to heat thanks to the rocky exterior and the magma that flows in their veins.*
+*The Xefor are born of the magma rivers of their home world Estrar I, whose magic allows them to reshape their bodies in a protracted process colloquially called reforging. Xefor broadly split in two groups, skybound and homebound. The former are the Xefor who travel the galaxy, the latter are the Xefor who remain on their home world. These two groups prefer radically different body types, the skybound Xefor prefer taller and stronger forms, while the homebound Xefor prefer smaller and sturdier forms. That said, regardless of body type Xefor are always resistant to heat thanks to the rocky exterior and the magma that flows in their veins.*
 
 --- 
  %%Melee Debuffer and Damage Resistance%%
@@ -10,10 +10,16 @@
 - Flex (Choose) +2
 # Special
 ## Free Armament
-For choosing this Power you transform your [[Universal Armament]] to a [[Melee Armament]] with the [[Stunning Aspect]], [[Inherent Aspect]] and the [[Immutable Aspect]]. 
+For choosing this Power you gain a [[Melee Armament]] with the [[Stunning Aspect]], [[Inherent Aspect]] and the [[Immutable Aspect]]. 
+## Journey
+When you gain this power choose a Journey, which determines the effects of your [[Magmania Blessing]]. You may gain both the effects of the Journeys by learning this Power twice.
+### Skybound
+The next time you make a [[Melee Trait|Melee Attack]], the target gains one stack of the [[Impacted Curse]]. At 6 stacks of the [[Magmania Blessing]] you deal an extra 2d4 damage.
+### Homebound
+The next time you take Damage you may decrease it by the number of stacks of this Condition and then decrease the stacks of this Blessing by one. However if any amount of that damage was [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]] you instead decrease the stacks of this Blessing by 2.
 # Actions
 #### Main Actions:
-##### Born below, 2 AP
+##### Born below, 1 AP
 - *You invigorate yourself*
 - Effect: Gain 1d6 stacks of the [[Magmania Blessing]]
 - [[Protected Trait|Protected]]
@@ -53,7 +59,7 @@ For choosing this Power you transform your [[Universal Armament]] to a [[Melee A
 - [[Defend Trait|Defend]] [[Charge Trait|Charge]]
 
 #### Drive Actions: 
-##### Wading Through Magma
+##### Magma Moat
 - *You hold a Foe down after they dared to strike you*
-- Effect: A Foe that attacked you gains the [[Impacted Curse]], if they already had any stacks of the [[Impacted Curse]] you also may roll your recovery die.
+- Effect: A Foe that is attacking you gains the [[Impacted Curse]], if they already had any stacks of the [[Impacted Curse]] cancel the attack.
 - [[Driven Trait|Driven]] [[Counter Trait|Counter]]

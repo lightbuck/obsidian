@@ -1,3 +1,4 @@
+#PH
 This section will teach you how to play S:FF, these steps will explain each part of the system as it becomes relevant during character creation. Read each chapter in full before trying to do what it says.
 
 ## 1) Finding a Character Concept

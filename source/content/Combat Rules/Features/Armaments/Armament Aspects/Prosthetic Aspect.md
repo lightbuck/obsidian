@@ -1,0 +1,1 @@
+This Armament substitutes an Armament with the [[Inherent Aspect]]. 

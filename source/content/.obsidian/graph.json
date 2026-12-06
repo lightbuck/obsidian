@@ -1,6 +1,6 @@
 {
   "collapse-filter": true,
-  "search": "",
+  "search": "-path:Deprecated  ",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -8,24 +8,52 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
-      "query": "path:\"Traits/Action Traits\"  ",
+      "query": "path:\"Combat Rules/Traits\"  ",
       "color": {
         "a": 1,
-        "rgb": 16744650
+        "rgb": 16730077
       }
     },
     {
-      "query": "path:\"Action Pools\"  ",
+      "query": "path:\"Combat Rules/Actions\"  ",
       "color": {
         "a": 1,
-        "rgb": 5399264
+        "rgb": 11761381
       }
     },
     {
-      "query": "path:\"Tests\"  ",
+      "query": "path:\"Combat Rules/Features/Boons\"  ",
       "color": {
         "a": 1,
-        "rgb": 2304048
+        "rgb": 7523571
+      }
+    },
+    {
+      "query": "tag:#PH",
+      "color": {
+        "a": 1,
+        "rgb": 16711680
+      }
+    },
+    {
+      "query": "tag:#WIP  ",
+      "color": {
+        "a": 1,
+        "rgb": 16711680
+      }
+    },
+    {
+      "query": "path:\"Combat Rules/Statuses\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 7298303
+      }
+    },
+    {
+      "query": "path:\"Combat Rules/Features/Armaments\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 7523571
       }
     }
   ],
@@ -34,11 +62,11 @@
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
-  "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 10,
-  "linkStrength": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.504328621908127,
+  "repelStrength": 11.581941640668,
+  "linkStrength": 0.843551236749117,
   "linkDistance": 250,
-  "scale": 0.5087618855792617,
-  "close": false
+  "scale": 0.20167083902760038,
+  "close": true
 }
