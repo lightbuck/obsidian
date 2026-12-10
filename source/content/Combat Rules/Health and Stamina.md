@@ -11,7 +11,7 @@ Afterward they roll their Recovery Die, whose roll determines how much Stamina t
 ### Stand Your Ground
 If the character chooses to stand their ground they may choose to remove all stacks of one Hex they are currently being afflicted by.
 ### Stumble Back
-When a Character stumbles back they may Move Away by half their base speed + 2. When they Stumble Back they also gain Stamina equal to the total amount of spaces moved. 
+When a Character stumbles back they may Move Away by half their base speed. They also gain Stamina equal to twice the amount of spaces moved. 
 # Health
 Health is a measure of how many wounds a character can accumulate before they are unable to continue fighting.
 When a Player Character loses a point of health they make a Fight Forever Check.
@@ -25,5 +25,10 @@ Bandage and Recover are separate keywords.
 Bandaging a Wound means employing temporary means to continue fighting despite the injury. In practice this means recovering Access to an Action you lost Access to due to a Wound it does NOT mean gaining a point of Health.
 ### Recover Health
 Recovering a Wound means you remove a Wound if it wasn't already Recovered and gain a point of Health.
+## Knock Out
+When a Character reaches 0 Health, they are Knocked Out. Which means they are unconscious and may no longer act for the remainder of the Scene.
+### Last Stand
+However, at any point, a Character may choose [[Defy Fate]] and make their Last Stand. The Character Returns to 1 Health and removes any Hexes or Curses. For this Scene they have all their Damage Rolls and Stamina Rolls Doubled.
+However, the next time they are Knocked out they will [[Death|Die]].
 # Object Health
 Physical Objects have health, which usually behaves differently from Character Health. Objects recover Health when they are fixed (which is done through a skill check) and they lose Health Points equal to the damage like a character's Stamina.

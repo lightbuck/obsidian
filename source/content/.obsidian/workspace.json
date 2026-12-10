@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "9e4a504bea030ae7",
+        "id": "b21da6b06e2e6784",
         "type": "tabs",
         "children": [
           {
-            "id": "a9bc7b20c3153411",
+            "id": "a1b99a76534deff4",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Combat Rules/Features/Armaments/Armaments.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Armaments"
+              "title": "New tab"
             }
           }
         ]
@@ -172,40 +168,42 @@
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "obsidian-git:Open Git source control": false
+      "command-palette:Open command palette": false
     }
   },
-  "active": "66452d616f34330a",
+  "active": "a1b99a76534deff4",
   "lastOpenFiles": [
-    "Combat Rules/Features/Armaments/Armament Blemishes.md",
-    "Combat Rules/Features/Armaments/Armaments.md",
-    "Combat Rules/Features/Armaments/Armament Aspects/Prosthetic Aspect.md",
-    "Combat Rules/Features/Armaments/Vehicle Armament.md",
-    "Combat Rules/Features/Armaments/Armament Aspects/Stunning Aspect.md",
-    "Combat Rules/Features/Armaments/Armament Aspects/Paracausal Aspect.md",
-    "Combat Rules/Features/Armaments/Armament Catalysts/Leaping Catalyst.md",
-    "Combat Rules/Actions/Powers/Zodiac Magics/The Phoenix Talon.md",
-    "Combat Rules/Foe Rules/Doom.md",
-    "Combat Rules/Features/Armaments/Universal Armament.md",
+    "Tests/Solo Campaign/Solo Campaigns/TEST PC Syrus.md",
+    "Combat Rules/Features/Boons/Basic Boons/I am Steadfast.md",
+    "Combat Rules/Features/Boons/Advanced Boons/I am Nimble.md",
+    "Combat Rules/Features/Boons/Advanced Boons/I am Alert.md",
+    "Combat Rules/Features/Boons/Unique Boons/I am Imperfect.md",
+    "Combat Rules/Features/Boons/Unique Boons/I am Vigorous.md",
+    "Combat Rules/Features/Boons/Unique Boons/I am Slippery.md",
+    "Combat Rules/Features/Boons/Unique Boons/I am Resilient.md",
+    "Combat Rules/Features/Boons/Basic Boons/I am Fast.md",
+    "Combat Rules/Features/Boons/Basic Boons/I am Tough.md",
+    "Combat Rules/Features/Armaments/Area Armament.md",
+    "Combat Rules/Actions/Powers/Hereditary Magics/Resono Magic.md",
+    "Combat Rules/Actions/Techniques/Drive Techniques/Eagle Eyed Techniques.md",
+    "Combat Rules/Actions/Techniques/Drive Techniques/Igniter Techniques.md",
+    "Combat Rules/Statuses/Hexes/Burning Hex.md",
+    "Combat Rules/Actions/Techniques/Drive Techniques/Flirt Techniques.md",
+    "Combat Rules/Actions/Techniques/Basic Techniques/Area Armament Techniques.md",
+    "Tests/Solo Campaign/Solo Campaigns/TEST PC Elva.md",
+    "Combat Rules/Features/Roles/Helper Role.md",
+    "Combat Rules/Features/Roles/Defender Role.md",
+    "Combat Rules/Actions/Banes/Inattentive Bane.md",
+    "Combat Rules/Actions/Banes/Arrogant Bane.md",
+    "Combat Rules/Features/Boons/Unique Boons/I am Focused.md",
+    "Combat Rules/Traits/Basic Traits/Ensured Trait.md",
+    "Tests/Solo Campaign/Solo Campaigns",
     "Combat Rules/Actions/Powers/Hereditary Magics/Ravenki Magic.md",
-    "Combat Rules/Actions/Powers/Outer Forces/Daemon In Machina.md",
-    "Combat Rules/Actions/Powers/Zodiac Magics/Vampirism.md",
-    "Deprecated/Styles (Deprecated)/Thaumalogian Style (Deprecated).md",
-    "Combat Rules/Actions/Powers/Practiced Arts/Oracular Deadeye.md",
-    "Combat Rules/The Battlefield.md",
+    "Combat Rules/Features/Boons/Advanced Boons/I am Big.md",
+    "Tests/Solo Campaign",
+    "Images/The Door At The End Of Time.png",
     "Untitled.base",
-    "Combat Rules/Actions/Powers/Zodiac Magics/Lycanthropy.md",
-    "Combat Rules/Actions/Techniques/Combined Techniques/Gymnastic Gunplay Techniques.md",
-    "Combat Rules/Actions/Powers/Zodiac Magics/The Storm Hook.md",
-    "Combat Rules/Actions/Techniques/Basic Techniques/Ranged Armament Techniques.md",
-    "Combat Rules/Health and Stamina.md",
-    "Combat Rules/Traits/Powerful Traits/Fling Trait.md",
-    "Combat Rules/Knock Outs.md",
-    "Combat Rules/NPCS.md",
     "Images/Skill Tier Table.png",
-    "Combat Rules/Spatial Rules/Ranges.md",
-    "Combat Rules/Spatial Rules/Directions.md",
     "Combat Rules/Spatial Rules",
     "Images/Away Example 3.png",
     "Images/Away Example 2.png",
@@ -215,16 +213,13 @@
     "Combat Rules/Actions/Techniques/Independent Techniques",
     "Combat Rules/Actions/Techniques/Combined Techniques",
     "Combat Rules/Actions/Techniques/Basic Techniques",
-    "Combat Rules/Features/Banes",
+    "Combat Rules/Actions/Banes",
     "Combat Rules/Features/Armaments/Armament Catalysts",
-    "Combat Rules/Traits/Drive Traits",
-    "Combat Rules/Game",
     "Combat Rules/Features/Boons/Combat Boons/Untitled.canvas",
     "Pasted image 20260821123806.png",
     "Combat Rules/Features/Features.canvas",
     "Pasted image 20260605002041.png",
     "Images/Armaments Sheet.png",
-    "Pasted image 20260518002241.png",
-    "Pasted image 20260225202001.png"
+    "Pasted image 20260518002241.png"
   ]
 }

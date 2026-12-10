@@ -6,7 +6,7 @@
 - 
 # Special
 ## Free Armament
-For choosing this Power you freely gain a [[Melee Armament]] with the [[Inherent Aspect]] and the [[Paracausal Aspect]].
+For choosing this Power you freely gain a [[Melee Armament]] with the [[Inherent Aspect]], [[Paracausal Aspect]] and the [[Immutable Aspect]].
 # Actions
 #### Main Actions:
 ##### You're gonna go far, 1 AP
@@ -19,7 +19,7 @@ For choosing this Power you freely gain a [[Melee Armament]] with the [[Inherent
 - [[Step Trait|Step(3)]] [[Aid Trait|Aid]]
 ##### That's what you get, 1 AP
 - *You sacrifice some of your energy to empower an Ally.*
-- Effect: Target an Alliy adjacent to you, talk self damage equal to the value of your Recovery Die. Choose one of the following benefits to give to your Ally:
+- Effect: Target an Ally adjacent to you, talk self damage equal to the value of your Recovery Die. Choose one of the following benefits to give to your Ally:
 	- +1d6 Stacks of the [[Energized Blessing]] 
 	- +1d6 Stacks of the [[Boosted Blessing]] 
 	- The [[Warded Blessing]]

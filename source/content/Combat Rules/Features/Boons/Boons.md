@@ -7,6 +7,7 @@ Basic Boons have tables to determine how their cost increases.
 Basic Boons may be acquired directly with EXP.
 ## Advanced Boons
 Advanced Boons can be acquired up to 3 times.
+Any one Character may have only one kind of Advanced Boon.
 ## Unique Boons
 Unique Boons cost 3 points and can be acquired a single time.
-Any character may only have a single Unique Boon.
+Any one Character may have only one kind of Unique Boon.

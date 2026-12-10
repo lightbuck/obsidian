@@ -1,3 +1,3 @@
-You can take an extra [[Actions#^45d755|Reaction]] per Round.
+You can take an extra [[Counter Trait|Counter Action]] per Round.
 
 Type: Advanced

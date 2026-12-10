@@ -17,11 +17,11 @@ For choosing this Power you freely gain a [[Vehicle Armament]] with the [[Flying
 - [[Afflict Trait|Afflict]] [[Consumed Trait|Consumed]]
 ##### Single minded destiny, 2 AP
 - *Description.*
-- Effect: Target an Ally, during their next turn, the base AP Cost of all actions they have Prepared is doubled, they gain 4 points of [[Adrenaline]].
+- Effect: Target an Ally or Yourself, during their next turn, the base AP Cost of all actions they have Prepared is doubled, they gain 4 points of [[Adrenaline]].
 - [[Charge Trait|Charge]] [[Afflict Trait|Afflict]]
 ##### Reveal Potential, 2 AP
 - *Description.*
-- Effect: Target an Ally that currently has an Install. That Install gains one effect from the following:
+- Effect: Target an Ally or Yourself that currently has an Install. That Install gains one effect from the following:
 	- You gain +5 Speed
 	- When you Attack deal an extra +2d8 [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]] to one Foe targeted by that Attack 
 	- You gain +2d6 to any Stamina Gained
@@ -56,7 +56,7 @@ For choosing this Power you freely gain a [[Vehicle Armament]] with the [[Flying
 #### Drive Actions: 
 ##### Wing Flap
 - *Description.*
-- Effect: Move in a line by half your speed. Alternately target a Character and [[Fling Trait|Fling]] them by 5 spaces.
+- Effect: Move in a line by your speed. Alternately target a Character and [[Fling Trait|Fling]] them by 5 spaces.
 - [[Driven Trait|Driven]] [[Woven Trait|Woven]]
 ##### Glide Through
 - *Description.*

@@ -1,0 +1,1 @@
+Once per Round, when you gain [[Adrenaline]] you also gain 1 point of [[Drive]].
