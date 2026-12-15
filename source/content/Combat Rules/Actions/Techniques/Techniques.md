@@ -9,7 +9,7 @@ Drive Techniques specify in providing Drive Actions that don't quite fit in othe
 Advanced Techniques offer more mechanical complexity, in a more similar fashion to [[Powers]].
 
 
-%%# Template
+%% Template
 Description
 Recommended Armaments:
 #### Main Actions:

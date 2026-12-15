@@ -5,7 +5,7 @@ Recommended Armaments:
 #### Main Actions:
 ##### Click Sheathe, 1 AP
 - *Description.*
-- Effect: Increase by one either the Amount or the Size of Dices of one of the Damage Rolls of your next Attack. Additionally you may Swap armaments.
+- Effect: Increase both the Amount or the Size of Dices of one of the Damage Rolls of your next Attack by one. Additionally you may Swap armaments.
 - [[Charge Trait|Charge]] 
 ##### Unsheathe, 1 AP
 - *Description.*
@@ -37,7 +37,7 @@ Recommended Armaments:
 ##### Warning Strike, 1 AP
 - *Description.*
 - Condition: Your last Action did not have the [[Attack Trait]]
-- Effect: Target a Foe, deal 1d4 [[Damage Types#False Damage|False Damage]]. Until the beginning of your next turn,  the Target targets you with an Attack or an Afflict they gain the [[Hunted Curse]]. If this turn you dealt damage to any Character's Health the target instead immediately gains the [[Hunted Curse]]. 
+- Effect: Target a Foe, deal 1d4 [[Damage Types#False Damage|False Damage]]. Until the beginning of your next turn, if the Target Attacks or Afflicts you, they gain the [[Hunted Curse]]. If this turn you dealt damage to any Character's Health the Target instead immediately gains the [[Hunted Curse]]. 
 - [[Melee Trait|Melee]] [[Attack Trait|Attack]] [[Afflict Trait|Afflict]] [[Consumed Trait|Consumed]] 
 #### Drive Actions: 
 ##### Unleashed Flow

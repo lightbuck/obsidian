@@ -1,5 +1,5 @@
-# Walls and Cover ^c3f85b
-## Walls ^6e6320
+# Walls and Cover
+## Walls
 A wall is something that exists within the environment that stops both movement and line of sight,
 Walls can have different [[Health and Stamina#^227d2d|Object Health]] values, here are some examples:
 - Wooden Planks: 4 Health
