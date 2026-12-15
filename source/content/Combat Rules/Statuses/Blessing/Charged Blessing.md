@@ -1,3 +1,3 @@
 At the end of your turn, gain a stack of this condition for every Effctive AP spent on an action with the [[Charging Trait]].
 
-When you take an Action without the [[Charging Trait]] spend all stacks of this Condition and if that action had the [[Attack Trait]] increase one of its damaging results for every 4 stacks you spent. If the action had the [[Defend Trait]] any stamina you gained from it is increased by 1d6 for every 4 stacks you spent.
+When you take an Action without the [[Charging Trait]] spend all stacks of this Condition and if that action had the [[Attack Trait]] deal an 1d6 extra damage to one Foe it targets for every 4 stacks you spent. If the action makes you gain stamina, the stamina gained from it is increased by 1d6 for every 4 stacks you spent.

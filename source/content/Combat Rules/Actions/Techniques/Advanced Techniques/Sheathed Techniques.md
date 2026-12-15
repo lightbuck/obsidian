@@ -1,10 +1,15 @@
 #WIP
 Description
 Recommended Armaments:
+[[Melee Armament]].
 #### Main Actions:
 ##### Click Sheathe, 1 AP
 - *Description.*
-- Effect: Your next attack has either the Amount or the Size of Dices of one of its Damage Rolls increased by one.
+- Effect: Increase by one either the Amount or the Size of Dices of one of the Damage Rolls of your next Attack. Additionally you may Swap armaments.
+- [[Charge Trait|Charge]] 
+##### Unsheathe, 1 AP
+- *Description.*
+- Effect: Your next Attack gains the [[Brutal Trait]]. Additionally you may Swap armaments.
 - [[Charge Trait|Charge]]
 ##### Impossible Cut, 1 AP
 - *Description.*
@@ -21,11 +26,29 @@ Recommended Armaments:
 #### Combo Actions: 
 ##### Sheathe Weapon, 1 AP
 - *Description.*
-- Condition: Your last Action had the [[Attack Trait]] and your Action before that one had the [[Charge Trait]]
-- Effect: Gain 1 point of [[Adrenaline]].
-- [[Traits]]
-#### Drive Actions: 
-##### DAE
+- Condition: Your last Action had the [[Attack Trait]].
+- Effect: Gain 1 point of [[Adrenaline]]. Additionally you may Swap armaments.
+- [[Charge Trait|Charge]] [[Consumed Trait|Consumed]] 
+##### No more games, 3 AP
 - *Description.*
-- Effect: 
+- Condition: Your last Action did not have the [[Attack Trait]]
+- Effect: Target a Foe, deal 2d8 damage and an extra 1d4 for ever every **consecutive** AP spent on an action without the [[Attack Trait]] or [[Afflict Trait]] including previous turns. This damage bonus can only stack up to 4d4.
+-  [[Attack Trait|Attack]] [[Brutal Trait|Brutal]] [[Consumed Trait|Consumed]] 
+##### Warning Strike, 1 AP
+- *Description.*
+- Condition: Your last Action did not have the [[Attack Trait]]
+- Effect: Target a Foe, deal 1d4 [[Damage Types#False Damage|False Damage]]. Until the beginning of your next turn,  the Target targets you with an Attack or an Afflict they gain the [[Hunted Curse]]. If this turn you dealt damage to any Character's Health the target instead immediately gains the [[Hunted Curse]]. 
+- [[Melee Trait|Melee]] [[Attack Trait|Attack]] [[Afflict Trait|Afflict]] [[Consumed Trait|Consumed]] 
+#### Drive Actions: 
+##### Unleashed Flow
+- *Description.*
+- Effect: Your next action loses the [[Consumed Trait]].
+- [[Driven Trait|Driven]] [[Woven Trait|Woven]]
+##### Reign of Terror
+- *Description.*
+- Effect: Until the end of this Turn after every 2 Effective AP spent, afflict a Foe that can see you with the [[Hunted Curse]].
+- [[Driven Trait|Driven]] [[Parallel Trait|Parallel]]
+##### Slow Advance
+- *Description.*
+- Effect: Target a Foe, until the end of this turn all actions allow you to move an amount of spaces toward the Target equal to their Effective AP cost at the beginning of that Action. If you end any of these movements adjacent to the Target they gain the [[Hunted Curse]].
 - [[Driven Trait|Driven]] [[Woven Trait|Woven]] [[Parallel Trait|Parallel]] [[Counter Trait|Counter]]
