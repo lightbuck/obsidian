@@ -1,1 +1,1 @@
-All Characters always have access to a [[Melee Armament]] with the [[Inherent Aspect]] and the [[Immutable Aspect]].
+All Characters always have access to a [[Melee Armament]] with the [[Inherent Aspect]].

@@ -27,8 +27,5 @@ Bandaging a Wound means employing temporary means to continue fighting despite t
 Recovering a Wound means you remove a Wound if it wasn't already Recovered and gain a point of Health.
 ## Knock Out
 When a Character reaches 0 Health, they are Knocked Out. Which means they are unconscious and may no longer act for the remainder of the Scene.
-### Last Stand
-However, at any point, a Character may choose [[Defy Fate]] and make their Last Stand. The Character Returns to 1 Health and removes any Hexes or Curses. For this Scene they have all their Damage Rolls and Stamina Rolls Doubled.
-However, the next time they are Knocked out they will [[Death|Die]].
 # Object Health
 Physical Objects have health, which usually behaves differently from Character Health. Objects recover Health when they are fixed (which is done through a skill check) and they lose Health Points equal to the damage like a character's Stamina.

@@ -1,40 +1,72 @@
-*Vampirism is a Curse, a literal Dark Magic Curse. Those affected are no longer able to gain sustenance from food and become highly sensitive to Sunlight. However in exchange they gain increased strength, sharp nails and the ability to siphon Paracausal energies, magic, through the use of fangs. The siphoned energies not only sustain the Vampire, but cause them to become more powerful and in some rare case, they may even mimic the siphoned magic.*
+#WIP
+*Vampirism is a Curse, a literal Dark Magic Curse. Those affected are no longer able to gain sustenance from food and become highly sensitive to Sunlight. However in exchange they gain increased strength and the ability to siphon Paracausal energies, magic. Vampires may only derive sustenance from blood and usually choose an individual to be their [[Vampire's Donor|Donor]]. The connection they have with this individual allows them to share the energy they siphon during combat. Furthermore, their blood itself can be used for powerful magics.*
+
+*Vampires are also capable of transforming into a bat which is the national animal of Bran, the Realm Vampirism was first unleashed in.*
 
 --- 
 
-Actions:
-- **The Frail**, 1 AP
-	- *You swipe at your foe, aiming to make them suffer more than anything*
-	- Effect: Target one Foe, deal 1d4 damage and they gain one stack of the [[Impacted Curse]].
-	- [[Attack Trait|Attack]] [[Afflict Trait|Afflict]] [[Melee Trait|Melee]] [[Mobile Trait|Mobile]]
-- **The Wretched**, 2 AP
-	- *You dig your teeth into your Foe, but fail to siphon them leaving behind a bloodied mess*
-	- Effect: Target one Foe, deal 2d10 damage. If you this action deals damage to Health, the Foe gains Stacks of the [[Impacted Curse]] equal to the damage dealt.
-	- [[Attack Trait|Attack]] [[Afflict Trait|Afflict]] [[Melee Trait|Melee]] [[Mobile Trait|Mobile]]
-- **Joining You, Finally**, 3 AP
-	- *You taste your own blood and it sends you in a frenzy, making you swipe at your Foe wildly*
-	- Effect: Target one Foe, deal inflict a stack of the [[Impacted Curse]] for every Health you and the Target are missing combined, additionally deal 1d6 damage by that amount. 
-	- [[Attack Trait|Attack]] [[Afflict Trait|Afflict]] [[Melee Trait|Melee]] [[Surprising Trait|Surprising]] [[Mobile Trait|Mobile]]
-- ###### The Fragile, 6 AP
-	- *You unleash your hunger and prey upon a Foe, siphoning not just their magic but their identity as well.*
-	- Effect: Target a Foe, remove 2 Health from them. If this action knocks out the Target you may remove up to two [[Wounds]] and restore two points of Health. Until you take 2 damage you may take an action that the Target has access to at no AP cost during your turn. 
-	- [[Mobile Trait|Mobile]] [[Final Trait|Final]]
+# Special
+## Blood Sucking and Bonding
+You may suck blood from another Human to Recover a Wound. If the person you drink Blood from a willing participant you may also anoint them to be your Donor. You can have any amount of Donors but the bond will fade if you do not drink blood from them for a week.
 
-Combo Actions: 
-- **Complication**, 1 AP
-	- *You double down on a Foe, digging your claws and twisting them not to actually wound them, but to provoke as much pain as possible*
-	- Condition: Your previous action inflicted the [[Impacted Curse]]
-	- Effect: The Target gains another stack of the [[Impacted Curse]], if the Target becomes [[Vulnerable Curse|Vulnerable]] because of this action you gain one stack of [[Adrenaline]]
-	- [[Afflict Trait|Afflict]]
-- **The Big Come Down**, 2 AP
-	- *You grab a Foe and dig your fangs into them, finally able to siphon them.*
-	- Condition: Your last action inflected the [[Vulnerable Curse]]
-	- Effect: Target the Foe you made [[Vulnerable Curse|Vulnerable]], deal damage to health equal to the amount of Action Points you had left before you took this action. Additionally gain points of [[Adrenaline]] equal to that amount. If this action knocks out the Target you may remove a [[Wounds|Wound]] and restore one point of Health.
-	- [[Melee Trait|Melee]] [[Attack Trait|Attack]] [[Consumed Trait|Consumed]]
+Whenever you gain Stamina you may choose to not gain it yourself but allow one of your bonded Allies to gain it instead.
+## Traits
+### Siphon Trait
+![[Siphon Trait]]
+# Actions
 
-Reactions: 
-- **No You Don't**, R
-	- *You defiantly spit blood in the face of a Foe who harmed you.*
-	- Condition: A foe dealt damage to your health
-	- Effect: The Triggering Foe gains one stack of the [[Impacted Curse]]
-	- [[Afflict Trait|Afflict]]
+#### Main Actions:
+##### Blood let, 1 AP
+- *You coat your weapon in your own blood.*
+- Effect: Your next attack deals an extra 1d6 [[Damage Types#Paracausal Damage|Paracausal Damage]] for every point of Health missing. Your next attack gains the [[Siphon Trait]].
+- [[Charge Trait|Charge]]
+##### Calm Heart Rate, 2 AP
+- *You quiet down and let your heart rate lower in an attempt to calm your hunger.*
+- Effect: Roll your Recovery Die Thrice and gain two of the Results.
+- [[Aid Trait|Aid]]
+##### Surge Blood, 2 AP
+- *Description.*
+- Effect: Target an Radius of 3 centered on you, all Foes take 1d6 damage and all Allies gain 1d6 Stamina. For every point of Health missing increase the Radius by 2.
+- [[Area Trait|Area]] [[Attack Trait|Attack]] [[Hands Free Trait|Hands Free]] [[Siphon Trait|Siphon]]
+##### Flip Vitae, 1 AP
+- *Description.*
+- Effect: Target a Bonded Character, choose if you gain Stamina equal to the Target's current amount of Stamina, or if the Target gains Stamina equal to your current amount of Stamina.
+- [[Aid Trait|Aid]]
+##### Leeching Bite, 1 AP
+- *Description.*
+- Effect: Target an Ally, deal 1d6 [[Damage Types#False Damage|False Damage]] to them and gain that amount, the target may choose a Curse or a Hex they are currently afflicted by, they loose all stacks of that Curse and you gain it instead. 
+- [[Aid Trait|Aid]]
+#### Combo Actions: 
+##### The Big Comedown, 2 AP
+- *Description.*
+- Condition: You are adjacent to a Character with the [[Vulnerable Curse]] and you are missing at least 2 points of Health.
+- Effect: Deal 1 point of True Damage to that Character, you Recover a Wound immediately. You gain one stack of the [[Impacted Curse]].
+- [[Attack Trait|Attack]]
+##### Blood Pulse, 2 AP
+- *Description.*
+- Condition: Your last Action made a Character gain Stamina.
+- Effect: They gain the same amount of Stamina they just gained again. Alternatively you gain it instead.
+- [[Aid Trait|Aid]]
+##### Helpful bloodsucker, 1 AP
+- *Description.*
+- Condition: Your last Action made a Character gain more Stamina than their Maximum Stamina.
+- Effect: Gain 1 Point of [[Adrenaline]].
+- [[Charge Trait|Charge]] [[Consumed Trait|Consumed]]
+##### Hunger Frenzy, 2 AP
+- *Description.*
+- Condition: At least one Character on the Battlefield is Knocked out or is missing a point of Health. And you are missing at least 1 point of Health.
+- Effect: Gain the [[Raging Install]]. In addition to the normal ways in which the Raging Install ends, you may end that Install the next time you Recover a Wound.
+- [[Charge Trait|Charge]]
+#### Drive Actions: 
+##### Bat Form
+- *Description.*
+- Effect: Until you take Damage to Health lower your Size by two, your speed becomes 5 and you have the [[Flighted Blessing]]. However you also lose access to all Armaments that don't have the [[Inherent Aspect]].
+- [[Driven Trait|Driven]] [[Parallel Trait|Parallel]] 
+##### Lick Weapon
+- *Description.*
+- Effect: The last Foe you damaged gains a stack of the [[Impacted Curse]].
+- [[Driven Trait|Driven]] [[Woven Trait|Woven]]
+##### Blood Gush
+- *Description.*
+- Effect: Target a Foe who just dealt Damage to your Health, they gain one stack of the [[Impacted Curse]].
+- [[Driven Trait|Driven]] [[Counter Trait|Counter]]

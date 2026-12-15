@@ -1,1 +1,1 @@
-The next time you deal damage or recover Stamina for yourself or other characters, reduce the amount by [[N]].
+The next time you deal damage or recover Stamina for yourself or other characters, reduce the amount by the amount of stacks of this Hex, then remove all stacks of this Hex.

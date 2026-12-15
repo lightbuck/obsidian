@@ -9,14 +9,16 @@
 	You temporarily shift your body in a minor way.
 - Flex (Choose) +2
 # Special
-## Free Armament
-For choosing this Power you gain a [[Melee Armament]] with the [[Stunning Aspect]], [[Inherent Aspect]] and the [[Immutable Aspect]]. 
+## Free Armaments
+For choosing this Power you freely gain the following Armament(s).
+### Magma Body
+A [[Melee Armament]] with the [[Stunning Aspect]] and the [[Inherent Aspect]]. 
 ## Journey
 When you gain this power choose a Journey, which determines the effects of your [[Magmania Blessing]]. You may gain both the effects of the Journeys by learning this Power twice.
 ### Skybound
 The next time you make a [[Melee Trait|Melee Attack]], the target gains one stack of the [[Impacted Curse]]. At 6 stacks of the [[Magmania Blessing]] you deal an extra 2d4 damage.
 ### Homebound
-The next time you take Damage you may decrease it by the number of stacks of this Condition and then decrease the stacks of this Blessing by one. However if any amount of that damage was [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]] you instead decrease the stacks of this Blessing by 2.
+The next time you take Damage you may decrease it by the number of stacks of this Condition and then decrease the stacks of this Blessing by one. However if any amount of that damage was [[Damage Types#Paracausal Damage|Paracausal Damage]] you instead decrease the stacks of this Blessing by 2.
 # Actions
 #### Main Actions:
 ##### Born below, 1 AP

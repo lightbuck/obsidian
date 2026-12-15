@@ -7,8 +7,10 @@
 - Flex (Choose) +2
 - Finesse (Choose) +2
 # Special
-## Free Armament
-For choosing this Power you freely gain a [[Melee Armament]] with the [[Inherent Aspect]] and the [[Immutable Aspect]].
+## Free Armaments
+For choosing this Power you freely gain the following Armament(s).
+## Bloodsten Implement
+A [[Melee Armament]] with the [[Prosthetic Aspect]].
 # Actions
 #### Main Actions:
 ##### Cymbal, 1 AP

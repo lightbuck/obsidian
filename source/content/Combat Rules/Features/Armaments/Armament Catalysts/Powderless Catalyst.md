@@ -1,0 +1,1 @@
+Actions taken with this Armament targeting Foes not within 5 Spaces of you have all [[Damage Types#Physical Damage|Physical Damage]] halved and gain the [[Surprising Trait]].

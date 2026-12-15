@@ -1,5 +1,5 @@
 These techniques aim to allow Characters to make use of Thrown Weapons, meaning weapons that are both ranged and melee. It also has multiple instances of the [[Piercing Trait]].
-Recommended Armaments: a [[Melee Armament]] or a [[Ranged Armament]]
+Recommended Armaments: a [[Melee Armament]] or a [[Firearm Armament]]
 #### Main Actions:
 ##### Double Throw, 1 AP
 - *You throw your Armament at two Foes at once.*

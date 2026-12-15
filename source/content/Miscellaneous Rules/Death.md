@@ -7,4 +7,4 @@
 Gone far away into the silent land;  
 When you can no more hold me by the hand,  
 Nor I half turn to go yet turning stay."
-> -Christina Rossetti
+> -Cristina Rossetti

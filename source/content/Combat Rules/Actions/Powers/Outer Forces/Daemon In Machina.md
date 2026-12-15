@@ -5,8 +5,10 @@
 - #PH
 
 # Special
-## Free Armament
-For choosing this Power you freely gain a [[Melee Armament]] with the [[Combined Aspect]].
+## Free Armaments
+For choosing this Power you freely gain the following Armament(s).
+### Demonic Gunblade
+A [[Melee Armament]] with the [[Combined Aspect]].
 # Actions
 #### Main Actions:
 ##### As Brave as a Lion, 1 AP

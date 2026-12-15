@@ -4,6 +4,10 @@
 ---
 %%Area, environment manipulation, self debuffing%%
 # Special
+## Free Armaments
+For choosing this Power you freely gain the following Armament(s).
+### Tome
+An [[Area Armament]].
 ## Schools
 When gaining this power, choose up to two schools, which represent which spells you have learned to write.
 ### School of Devastation

@@ -1,0 +1,1 @@
+All damage this Armament deals becomes [[Damage Types#False Damage|False Damage]], this effect supersedes other [[Damage Types|Damage Type]] altering Effects unless those Effects are from Powers.

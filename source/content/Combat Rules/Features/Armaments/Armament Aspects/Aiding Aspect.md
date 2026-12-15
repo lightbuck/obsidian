@@ -1,0 +1,1 @@
+You may apply the effects of [[Catalysts]] on this armament for Actions with the [[Aid Trait]].

@@ -6,8 +6,13 @@
 - "Storm Hook Knowledge"
 - "Work with lightning"
 - Flex
-
-#### Actions:
+# Special
+## Free Armaments
+For choosing this Power you freely gain the following Armament(s).
+### Conduit
+A [[Melee Armament]] #PH
+# Main
+#### Main Actions:
 ##### Of Ice And Snow, 2 AP
 - *You strike a foe with a lightning bolt*
 - Effect: Target one foe within 3 spaces of you, deal 2d6 damage.

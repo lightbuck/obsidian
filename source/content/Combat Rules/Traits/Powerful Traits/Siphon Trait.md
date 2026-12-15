@@ -1,0 +1,1 @@
+After resolving this Action, gain Stamina equal to the amount of [[Damage Types#Paracausal Damage|Paracausal Damage]] dealt. 

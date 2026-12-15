@@ -6,10 +6,10 @@
 ![[From My Destruction]]
 # Actions
 [[Ravenki Magic]]
-[[Active Exceed]]
+[[Active Exceed (Deprecated)]]
 ## Main Actions
-![[Active Exceed#Mega Fist, 4 AP]]
-![[Active Exceed#Launch, 2 AP]]
+![[Active Exceed (Deprecated)#Mega Fist, 4 AP]]
+![[Active Exceed (Deprecated)#Launch, 2 AP]]
 ![[Ravenki Magic#Single minded destiny, 2 AP]]
 ![[Ravenki Magic#Fated and Furious, 1 AP]]
 ![[Ravenki Magic#Impossible Flight, 1 AP]]
@@ -19,7 +19,7 @@
 ![[Ravenki Magic#Fly at Dawn, 1 AP]]
 
 ## Drive Actions
-![[Active Exceed#Iron Skin]]
+![[Active Exceed (Deprecated)#Iron Skin]]
 ![[Ravenki Magic#Wing Flap]]
 # Armaments
 ## Ravenki Wings

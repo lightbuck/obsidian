@@ -1,1 +1,1 @@
-Half of all final Physical Damage dealt using this Armament is converted to [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]].
+All Physical Damage dealt using this Armament is converted to [[Damage Types#Paracausal Damage|Paracausal Damage]].

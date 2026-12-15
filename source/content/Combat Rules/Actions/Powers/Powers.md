@@ -8,7 +8,7 @@ These magics are available to Humans based on their parents.
 ## Practiced Arts
 Practiced Arts are magics of special techniques anyone could make use of.
 - [[The Shadow Dance]]
-- [[Active Exceed]]
+- [[Active Exceed (Deprecated)]]
 - [[Astracentrism]]
 - [[Mana Scripting]]
 - [[The Bright Blades]]

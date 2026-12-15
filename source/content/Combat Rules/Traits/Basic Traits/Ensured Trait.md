@@ -1,1 +1,1 @@
-You may reroll any rolls of this action one time, choosing which to use every time.
+You may reroll any rolls of this action one time, choosing which result to use.

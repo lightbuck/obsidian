@@ -3,8 +3,10 @@
 --- 
 %% High melee DPS, self Damage %%
 # Special
-## Free Armament
-For choosing this Power you freely gain a [[Melee Armament]] with the [[Immutable Aspect]].
+## Free Armaments
+For choosing this Power you freely gain the following Armament(s).
+## The Bright Blade
+A [[Melee Armament]].
 # Actions
 #### Main Actions:
 ##### Broken Bones, 1 AP

@@ -36,17 +36,17 @@ Gain a [[Companion Armament]] with two Catalysts of your choice from its normal 
 #### Main Actions
 ##### Osseoturgy, 1 AP
 - *You summon a weapon made of bone.*
-- Effect: Gain either a [[Melee Armament]] or a [[Ranged Armament]], with the [[Spirited Catalyst]] and no other Catalysts or Aspects. Swap to this Armament for free. When you swap off of this Armament you lose it. Alternatively a currently equipped Armament gains a Catalyst of your choosing.
+- Effect: Gain either a [[Melee Armament]] or a [[Firearm Armament]], with the [[Spirited Catalyst]] and no other Catalysts or Aspects. Swap to this Armament for free. When you swap off of this Armament you lose it. Alternatively a currently equipped Armament gains a Catalyst of your choosing.
 - [[Mobile Trait|Mobile]] [[Spirit Trait|Spirit (-4)]]
 ##### Wrathful Spirits, 1 AP
 - *You summon bone bullets, coat your weapon with sharpened bone fragments or empower your weapons in some other way Using Spirit Energy.*
-- Effect: Your next attack gains +1d6 [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]]. Add an extra +1d4 [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]] for every extra AP spent on this action, and add an extra -2 to the [[Spirit Trait]] of this action.
+- Effect: Your next attack gains +1d6 [[Damage Types#Paracausal Damage|Paracausal Damage]]. Add an extra +1d4 [[Damage Types#Paracausal Damage|Paracausal Damage]] for every extra AP spent on this action, and add an extra -2 to the [[Spirit Trait]] of this action.
 - [[Charge Trait|Charge]] [[Spirit Trait|Spirit (-4)]] [[Poly Trait|Poly]]
 #### Combo Actions:
 ##### Twist the bone knife, 1 AP
 - *You overflow Foe's wound with Spirit Energy to make them more vulnerable.*
 - Condition: Your last action dealt damage to a Foe's [[Health and Stamina|Health]]
-- Effect: Target the triggering Foe, they take 1d4 [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]] and your next attack against them deals an extra 1d8 [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]].
+- Effect: Target the triggering Foe, they take 1d4 [[Damage Types#Paracausal Damage|Paracausal Damage]] and your next attack against them deals an extra 1d8 [[Damage Types#Paracausal Damage|Paracausal Damage]].
 - [[Attack Trait|Attack]] [[Hands Free Trait|Hands Free]] [[Afflict Trait|Afflict]] [[Spirit Trait|Spirit (-6)]]
 
 # Actions
@@ -75,18 +75,18 @@ Gain a [[Companion Armament]] with two Catalysts of your choice from its normal 
 - [[Area Trait|Area]] [[Attack Trait|Attack]] [[Hands Free Trait|Hands Free]] [[Spirit Trait|Spirit (-ALL)]]
 ##### Move on, 1 AP
 - *You redirect spirit energy to flow around you in a chaotic manner.*
-- Condition: Your last action spent [[Spirit Energy Blessing]] or dealt [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]].
+- Condition: Your last action spent [[Spirit Energy Blessing]] or dealt [[Damage Types#Paracausal Damage|Paracausal Damage]].
 - Effect: Target all adjacent Characters 1d4 damage for every stack of the [[Spirit Energy Blessing]] spent by the triggering action up to 4d4. Push all Targets 3 spaces away.
 - [[Attack Trait|Attack]] [[Area Trait|Area]] [[Hands Free Trait|Hands Free]]
 ##### Death Begets Death, 2 AP
 - *You collect the Spirit Energy of a foe you just harmed.*
-- Condition: Your last action knocked dealt damage to a Foe's Health or dealt [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]].
+- Condition: Your last action knocked dealt damage to a Foe's Health or dealt [[Damage Types#Paracausal Damage|Paracausal Damage]].
 - Effect: Gain 1d6 [[Spirit Energy Blessing]] and an extra 1d6 for every point of Health that Foe has missing.
 - [[Charge Trait|Charge]]
 #### Drive Actions
 ##### Lullaby of the End
 - *Description.*
-- Effect: Add to the board a Spirit Energy Whisp in a space adjacent to each Character you dealt [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]] to with your last Action.
+- Effect: Add to the board a Spirit Energy Whisp in a space adjacent to each Character you dealt [[Damage Types#Paracausal Damage|Paracausal Damage]] to with your last Action.
 - [[Driven Trait|Driven]] [[Woven Trait|Woven]]
 ##### Spiritual Recycling
 - *Description.*

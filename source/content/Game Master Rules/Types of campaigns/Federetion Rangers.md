@@ -1,4 +1,3 @@
-
 Founded by the Intergalactic Federation to reach where a military can't reach. Autonomous teams of combatants are sent out on missions throughout the galaxy to help those who can't help themselves, showing them the protections enjoyed by the Realms part of the Galactic Federation. 
 
 You follow orders, you save people. The missions keep coming and so do your paychecks. All you have to do is put your life on the line every day. But it's worth it, after all you are saving people. Sure, there are times in which you won't understand how what you are doing helps people. But you trust the Federation, and the more you trust it the more it will trust you to do what needs to be done in the name of a safer Galaxy.

@@ -10,7 +10,7 @@ Recommended Armaments:
 - *Description.*
 - Effect: Remove up to 6 stacks of a Blessing from an adjacent Foe, if you had the [[Hidden Blessing]] when you took this action you gain the stacks you removed and this action gains the [[Charge Trait]].
 - [[Afflict Trait|Afflict]] [[Step Trait|Step(2)]]
-##### Grand Theft Armament, 2 AP
+##### Grand Theft Armament, 1 AP
 - *Description.*
 - Effect: Target an adjacent Foe, if they have the [[Vulnerable Curse]] you may take an [[Armaments|Armament]] without the [[Inherent Aspect]] from the Target. You may immediately swap to it and at the GM's discretion you may gain access to one action that your Foe takes with that Armament. You drop the stolen Armament (in an adjacent space chosen by the GM) if you take damage to health or gain the [[Impacted Curse]].
 - [[Afflict Trait|Afflict]] [[Step Trait|Step(2)]]
@@ -26,7 +26,7 @@ Recommended Armaments:
 ##### Flashy Reappearance, 1 AP
 - *Description.*
 - Condition: You have the [[Hidden Blessing]].
-- Effect: Remove the [[Hidden Blessing]] and place yourself back on The Battlefield.  All foes adjacent to you take 1d6 damage.
+- Effect: Remove the [[Hidden Blessing]] and place yourself back on The Battlefield.  All foes adjacent to you take 1d6 [[Damage Types#False Damage|False Damage]].
 - [[Attack Trait|Attack]] [[Surprising Trait|Surprising]] [[Mental Trait|Mental]]
 ##### Menace, 1 AP
 - *Description.*
@@ -50,9 +50,9 @@ Recommended Armaments:
 - [[Driven Trait|Driven]] [[Woven Trait|Woven]]
 ##### Intercept #PH
 - *Description.*
-- Effect: You may take this action while you have the [[Hidden Blessing]], remove it if you have it. Cancel an attack directed at an Ally.
+- Effect: You may take this action while you have the [[Hidden Blessing]], remove it if you have it.
 - [[Driven Trait|Driven]] [[Counter Trait|Counter]]
 ##### Thief's Loyalty
 - *Description.*
-- Effect: You may take this action while you have the [[Hidden Blessing]], remove it if you have it. Retarget an Action that has the [[Afflict Trait]], and that was directed at one of your Allies, to yourself.
+- Effect: You may take this action while you have the [[Hidden Blessing]], remove it if you have it. Retarget to yourself an Action that has the [[Afflict Trait]] or the [[Attack Trait]] that was directed at one of your Allies.
 - [[Driven Trait|Driven]] [[Counter Trait|Counter]]

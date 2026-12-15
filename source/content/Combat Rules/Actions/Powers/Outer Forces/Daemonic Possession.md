@@ -9,8 +9,10 @@
 	You summon you Daemon as an entity separate from yourself, it can move freely but it needs to be within a 64 meters of you before it unmanifest
 
 # Special
-## Free Armament
-For choosing this Power you freely gain a [[Defensive Armament]] with the [[Inherent Aspect]] and the [[Immutable Aspect]].
+## Free Armaments
+For choosing this Power you freely gain the following Armament(s).
+### Daemon
+A [[Defensive Armament]] with the [[Inherent Aspect]].
 # Actions
 #### Main Actions:
 ##### Procedurally Generated Ritual, 1 AP
@@ -19,15 +21,15 @@ For choosing this Power you freely gain a [[Defensive Armament]] with the [[Inhe
 - [[Sacrifice Trait|Sacrifice]] [[Defend Trait|Defend]]
 ##### Open Source Bloodshed, 2 AP
 - *You absorb Spirit Energy around you to feed your Daemon.*
-- Effect: Target a radius of 3, all Characters other than you take 2d6 [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]], if this action exhausts a Character's Stamina you may roll your [[Health and Stamina#^7170e3|Recovery Die]]. 
+- Effect: Target a radius of 3, all Characters other than you take 2d6 [[Damage Types#Paracausal Damage|Paracausal Damage]], if this action exhausts a Character's Stamina you may roll your [[Health and Stamina#^7170e3|Recovery Die]]. 
 - [[Sacrifice Trait|Sacrifice]] [[Defend Trait|Defend]] [[Attack Trait|Attack]] [[Area Trait|Area]]
 ##### Mono-Threaded Crucifixion, 2 AP
 - *You use your Daemon to deliver a devastating Blow and then you let it feed on the spoils*
-- Effect: Target a Foe that you can see, deal 4d6 [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]].
+- Effect: Target a Foe that you can see, deal 4d6 [[Damage Types#Paracausal Damage|Paracausal Damage]].
 - [[Sacrifice Trait|Sacrifice]] [[Attack Trait|Attack]] [[Hands Free Trait|Hands Free]]
 ##### Multi-Threaded Skewering, 1 AP
 - *You use your Daemon to deliver a devastating Blow and then you let it feed on the spoils*
-- Effect: Target a Foe that you can see, deal 2d6 [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]].
+- Effect: Target a Foe that you can see, deal 2d6 [[Damage Types#Paracausal Damage|Paracausal Damage]].
 - [[Sacrifice Trait|Sacrifice]] [[Attack Trait|Attack]] [[Hands Free Trait|Hands Free]]
 ##### Push, 1 AP
 - *You allow your Daemon to take over your body*
@@ -46,7 +48,7 @@ For choosing this Power you freely gain a [[Defensive Armament]] with the [[Inhe
 ##### Back End Imp, 1 AP
 - *Description*
 - Condition: You have the [[Daemonic Install]]
-- Effect: Target one Character within line of sight, deal 2d4 [[Damage Types Prototype#Paracausal Damage|Paracausal Damage]]. If this action exhausts the Character's Stamina you may roll your [[Health and Stamina#^7170e3|Recovery Die]].
+- Effect: Target one Character within line of sight, deal 2d4 [[Damage Types#Paracausal Damage|Paracausal Damage]]. If this action exhausts the Character's Stamina you may roll your [[Health and Stamina#^7170e3|Recovery Die]].
 - [[Attack Trait|Attack]] [[Mobile Trait|Mobile]] [[Ranged Trait|Ranged]] [[Sacrifice Trait|Sacrifice]] [[Hands Free Trait|Hands Free]]
 ##### Front End Gargoyle, 2 AP
 - *Description*

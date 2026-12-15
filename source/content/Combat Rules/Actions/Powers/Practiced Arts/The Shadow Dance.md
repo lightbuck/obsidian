@@ -1,3 +1,4 @@
+#WIP
 *The Shadow Dance is both an art and an Aspect of Magic, to make use of the latter a performer must demonstrate mastery over the former to a judge of The Court. The Aspect of Magic itself allows the dancer to transform shadows into portals that they alone may use.*
 
 ---

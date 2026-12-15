@@ -8,7 +8,10 @@
 - Manifest (Phoenix Talon) +3
 	You summon the flames of the Phoenix Talon
 # Special
-## Free Armament
+## Free Armaments
+For choosing this Power you freely gain the following Armament(s).
+### Justice in your palm
+An [[Area Armament]] with the [[Inherent Aspect]].
 # Actions
 #### Main Actions:
 ##### Heart Afire, 2 AP

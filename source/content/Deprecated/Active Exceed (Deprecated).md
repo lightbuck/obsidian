@@ -9,8 +9,8 @@ Choose between:
 or
 - Expert in Flex
 - Master in Fleet.
-
-#### Actions:
+# Actions
+#### Main Actions:
 ##### Mega Fist, 4 AP
 - *You charge forward, destroying anything in your path*
 - Effect: Target a Foe, deal 6d8 damage.

@@ -6,8 +6,10 @@
 - "Work with Name"
 
 # Special
-## Free Armament
-For choosing this Power you freely gain an [[Area Armament]] with the [[Inherent Aspect]].
+## Free Armaments
+For choosing this Power you freely gain the following Armament(s).
+## The Flower
+An [[Area Armament]] with the [[Inherent Aspect]].
 # Actions
 #### Main Actions:
 ##### MAE, 2 AP
