@@ -10,7 +10,7 @@ Recommended Armaments:
 - [[Multi Trait|Multi(Area, Ranged)]] [[Attack Trait|Attack]] [[Heavy Trait|Heavy(3)]]
 ##### Absorb Ionization, 1 AP
 - *Description.*
-- Effect: Target an adjacent Foe, deal 1d6 damage, your next attack gains with this Armament deals an 1d6 damage.
+- Effect: Target a Foe within 3 spaces of you, deal 1d6 damage, your next attack gains with this Armament deals an 1d6 damage.
 - [[Multi Trait|Multi(Area, Ranged)]] [[Attack Trait|Attack]] [[Charge Trait|Charge]]
 ##### Brute Force Thrust, 1 AP
 - *Description.*
@@ -31,21 +31,21 @@ Recommended Armaments:
 - Condition: Your previous action had the [[Attack Trait]]
 - Effect: Target all adjacent characters, they take 1d4 damage. Your next action deals an extra 1d4 damage.
 - [[Multi Trait|Multi(Area, Ranged)]] [[Attack Trait|Attack]] [[Heavy Trait|Heavy(3)]] 
-##### CAE, 1 AP
+##### Sputtering Reload, 1 AP
 - *Description.*
-- Condition: 
-- Effect: 
-- [[Traits]]
-##### CAE, 1 AP
+- Condition: You currently have Effects that will increase damage on your next Attack.
+- Effect: All ongoing Effects that will increase the damage of your next attack are delayed. Meaning your next attack gains none of the effects, but the following attack does instead.
+- [[Charge Trait|Charge]]
+##### Incoming Misfire, 1 AP
 - *Description.*
-- Condition: 
-- Effect: 
-- [[Traits]]
-##### CAE, 1 AP
+- Condition: You currently have Effects that will increase damage on your next Attack.
+- Effect: Your next Area Attack has all of its sizes doubled. Cancel all Effects that will increase damage on your next Attack.
+- [[Charge Trait|Charge]]
+##### Expensive Reload, 2 AP
 - *Description.*
-- Condition: 
-- Effect: 
-- [[Traits]]
+- Condition: Your last action had the [[Attack Trait]]
+- Effect: Roll your recovery Die twice, choose one result to gain as Stamina as normal. The other Result is added to your next Attack as damage.
+- [[Charge Trait|Charge]] [[Defend Trait|Defend]]
 #### Drive Actions: 
 ##### DAE
 - *Description.*
