@@ -3,7 +3,7 @@ Statuses are temporary effects.
 Removing a Status is referred to as Cleansing.
 # Types of Statuses
 ## Hexes
-Hexes are temporary negative effects which usually decay one stack at the time at the end of the affected character's turn. When you Cleanse a Hex you remove all of its stacks at once.
+Hexes are temporary negative effects which usually decay one stack at the time at the end of the affected character's turn unless specified. When you Cleanse a Hex you remove all of its stacks at once.
 ## Curses
 Curses are more long lasting negative effects. When you Cleanse a Curse you remove one of its stacks at a time and they do not universally decay.
 ## Blessings

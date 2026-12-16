@@ -4,8 +4,8 @@ Recommended Armaments:
 [[Melee Armament]].
 #### Main Actions:
 ##### Click Sheathe, 1 AP
-- *Description.*
-- Effect: Increase both the Amount or the Size of Dices of one of the Damage Rolls of your next Attack by one. Additionally you may Swap armaments.
+- *You push your weapon ever so slightly using your thumb, preparing to strike.*
+- Effect: Increase both the Amount or the Size of Dices of one of the Damage Rolls of your next Attack by one. 
 - [[Charge Trait|Charge]] 
 ##### Unsheathe, 1 AP
 - *Description.*
