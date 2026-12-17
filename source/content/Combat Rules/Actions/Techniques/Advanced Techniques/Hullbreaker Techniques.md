@@ -10,7 +10,7 @@ Recommended Armaments:
 - [[Multi Trait|Multi(Area, Ranged)]] [[Attack Trait|Attack]] [[Heavy Trait|Heavy(3)]]
 ##### Absorb Ionization, 1 AP
 - *Description.*
-- Effect: Target a Foe within 3 spaces of you, deal 1d6 damage, your next attack gains with this Armament deals an 1d6 damage.
+- Effect: Target a Foe within 3 spaces of you, deal 1d6 damage, your next attack with this Armament deals an extra 1d6 damage.
 - [[Multi Trait|Multi(Area, Ranged)]] [[Attack Trait|Attack]] [[Charge Trait|Charge]]
 ##### Brute Force Thrust, 1 AP
 - *Description.*
