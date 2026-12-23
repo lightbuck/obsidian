@@ -8,15 +8,20 @@ There are 4 types of Actions:
 Sometimes effects will call for 'Effective APs', this is the measure of how many Action Points you would spend without counting [[Adrenaline]].
 For example: if you take two actions, one that costs 2 AP and one that costs 3 AP, but reduce the cost of the latter with one stack of Adrenaline, in total you would spen 4 AP. But in this scenario the Effective AP you spent would be 5.
 Reactions count for 1 AP.
-
 # Learning and Preparing Actions
 Characters Learn and Prepare Actions. When a Character enters combat, they only have access to their Prepared Actions and the [[Universal Actions]], the former is a small pool of 8 Main/Combo Actions and 2 Drive Actions. When a Character chooses which Actions are prepared, they do so out of their pool of Learned Actions. A Character starts with a #PH 6 Main/Combo Actions Known and 0 Drive Actions Learned. 
-When Learning Actions, a Character will pick them from Action Sources such as [[Powers]] and [[Techniques]] they have access to. Any one Character may have access to any amount of Sources, but each type of Source has a required investment:
-- [[Powers]] require you to Lean 3 Actions from them
-- [[Techniques]] require you to Learn 2 Actions from them
-- [[Banes]] require you to Learn and Prepare 1 Action from them
-Sources also have certain limitations that may be more based on Roleplay, for exmaple only Alkeans can make use of [[Alkean Magic]].
+Sources also have certain limitations that may be more based on Roleplay, for example only [[Alkean Kin|Alkeans]] can make use of [[Alkean Magic]].
 There are limitations on changing Learned Actions:
 - An Action from a [[Powers|Power]] can only be swapped to another Action from the same Power.
 - You may lose access to a [[Techniques|Technique]] to gain another.
 - You cannot swap [[Banes]], but they may be removed by [[Banes#Mending a Bane|Mending Them]] allowing you to Learn and Prepare other actions in their place.
+# Levels
+Your level with any one source is equal to the amount of Actions of that source that you have prepared.
+## Action Levels
+All actions have levels, if the level of the Action is greater than your level with the source of that Action then it gains the [[Underlevelled Trait]].
+You may only have only one action with the [[Underlevelled Trait]] at any time.
+> [!info] Designer's Notes
+> Very contextually simple Actions usually have a level of 0 while more complex or powerful Actions usually have a level of 2 or 3
+> [[Final Trait|Final]] Actions always have a level of 7.
+> [[Drive Techniques]] Actions and [[Banes]] always have a level of 0.
+

@@ -13,16 +13,19 @@ An [[Area Armament]] with the [[Inherent Aspect]].
 #### Main Actions:
 ##### MAE, 2 AP
 - *Description.*
+- Level: #PHLEVEL
 - Effect: 
 - [[Traits]]
 #### Combo Actions: 
 ##### CAE, 1 AP
 - *Description.*
 - Condition: 
+- Level: #PHLEVEL
 - Effect: 
 - [[Traits]]
 #### Drive Actions: 
 ##### DAE
 - *Description.*
+- Level: #PHLEVEL
 - Effect: 
 - [[Driven Trait|Driven]] [[Woven Trait|Woven]] [[Parallel Trait|Parallel]] [[Counter Trait|Counter]]

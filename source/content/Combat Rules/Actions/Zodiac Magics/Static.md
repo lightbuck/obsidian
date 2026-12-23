@@ -8,19 +8,22 @@
 Actions:
 - **Name**, 1 AP
 	- *Description*
-	- Effect:
+	- Level: #PHLEVEL
+- Effect:
 	- [[Traits]]
 
 Combo Actions: 
 - **Name**, 1 AP
 	- *Description*
 	- Condition:
-	- Effect:
+	- Level: #PHLEVEL
+- Effect:
 	- [[Traits]]
 
 Reactions: 
 - **Name**, R
 	- *Description*
 	- Condition:
-	- Effect:
+	- Level: #PHLEVEL
+- Effect:
 	- [[Traits]]

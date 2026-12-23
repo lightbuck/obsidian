@@ -7,315 +7,183 @@
   "vaultMatchTimeoutMs": 2000,
   "vaultApplyWarnFiles": 1000,
   "lastVaultReplace": {
-    "startedAt": 1798046601368,
-    "pattern": "\\n- Level: 0",
+    "startedAt": 1798046895069,
+    "pattern": "- Level: #PHLEVEL",
     "flags": "g",
-    "replacement": "",
+    "replacement": "- Level: 0",
     "files": [
       {
         "path": "Combat Rules/Actions/Drive Techniques/Wallrunner Techniques.md",
-        "afterHash": 3182567125,
+        "afterHash": 609928832,
         "matchCount": 3,
         "edits": [
           {
-            "index": 81,
-            "before": "\n- Level: 0",
-            "after": ""
+            "index": 82,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
           },
           {
-            "index": 474,
-            "before": "\n- Level: 0",
-            "after": ""
+            "index": 482,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
           },
           {
-            "index": 753,
-            "before": "\n- Level: 0",
-            "after": ""
-          }
-        ]
-      },
-      {
-        "path": "Combat Rules/Actions/Drive Techniques/Rage Techniques.md",
-        "afterHash": 1654805545,
-        "matchCount": 2,
-        "edits": [
-          {
-            "index": 90,
-            "before": "\n- Level: 0",
-            "after": ""
-          },
-          {
-            "index": 231,
-            "before": "\n- Level: 0",
-            "after": ""
+            "index": 768,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
           }
         ]
       },
       {
         "path": "Combat Rules/Actions/Drive Techniques/Venomous Techniques.md",
-        "afterHash": 1635996988,
+        "afterHash": 2793176335,
         "matchCount": 1,
         "edits": [
           {
-            "index": 96,
-            "before": "\n- Level: 0",
-            "after": ""
+            "index": 97,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
           }
         ]
       },
       {
         "path": "Combat Rules/Actions/Drive Techniques/Trapping Techniques.md",
-        "afterHash": 2509843033,
+        "afterHash": 245775882,
         "matchCount": 3,
         "edits": [
           {
-            "index": 89,
-            "before": "\n- Level: 0",
-            "after": ""
+            "index": 90,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
           },
           {
-            "index": 349,
-            "before": "\n- Level: 0",
-            "after": ""
+            "index": 357,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
           },
           {
-            "index": 581,
-            "before": "\n- Level: 0",
-            "after": ""
+            "index": 596,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
           }
         ]
       },
       {
         "path": "Combat Rules/Actions/Drive Techniques/Path Finder Techniques.md",
-        "afterHash": 143078636,
+        "afterHash": 2352230222,
         "matchCount": 2,
         "edits": [
           {
-            "index": 109,
-            "before": "\n- Level: 0",
-            "after": ""
+            "index": 110,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
           },
           {
-            "index": 438,
-            "before": "\n- Level: 0",
-            "after": ""
+            "index": 446,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          }
+        ]
+      },
+      {
+        "path": "Combat Rules/Actions/Drive Techniques/Rage Techniques.md",
+        "afterHash": 68641431,
+        "matchCount": 2,
+        "edits": [
+          {
+            "index": 91,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 239,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
           }
         ]
       },
       {
         "path": "Combat Rules/Actions/Drive Techniques/Igniter Techniques.md",
-        "afterHash": 2481714451,
+        "afterHash": 410279029,
         "matchCount": 2,
         "edits": [
           {
-            "index": 87,
-            "before": "\n- Level: 0",
-            "after": ""
+            "index": 88,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
           },
           {
-            "index": 273,
-            "before": "\n- Level: 0",
-            "after": ""
+            "index": 281,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
           }
         ]
       },
       {
         "path": "Combat Rules/Actions/Drive Techniques/Flirt Techniques.md",
-        "afterHash": 1201108382,
+        "afterHash": 2141493142,
         "matchCount": 2,
         "edits": [
           {
-            "index": 170,
-            "before": "\n- Level: 0",
-            "after": ""
+            "index": 171,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
           },
           {
-            "index": 658,
-            "before": "\n- Level: 0",
-            "after": ""
+            "index": 666,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
           }
         ]
       },
       {
         "path": "Combat Rules/Actions/Drive Techniques/Eagle Eyed Techniques.md",
-        "afterHash": 2019815,
+        "afterHash": 3967685910,
         "matchCount": 3,
         "edits": [
           {
-            "index": 121,
-            "before": "\n- Level: 0",
-            "after": ""
+            "index": 122,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
           },
           {
-            "index": 413,
-            "before": "\n- Level: 0",
-            "after": ""
+            "index": 421,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
           },
           {
-            "index": 618,
-            "before": "\n- Level: 0",
-            "after": ""
+            "index": 633,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
           }
         ]
       },
       {
         "path": "Combat Rules/Actions/Drive Techniques/Drive Techniques.md",
-        "afterHash": 742481140,
+        "afterHash": 1448615559,
         "matchCount": 1,
         "edits": [
           {
-            "index": 202,
-            "before": "\n- Level: 0",
-            "after": ""
+            "index": 203,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
           }
         ]
       },
       {
         "path": "Combat Rules/Actions/Drive Techniques/Disarming Techniques.md",
-        "afterHash": 165663842,
+        "afterHash": 972253568,
         "matchCount": 2,
         "edits": [
           {
-            "index": 110,
-            "before": "\n- Level: 0",
-            "after": ""
+            "index": 111,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
           },
           {
-            "index": 330,
-            "before": "\n- Level: 0",
-            "after": ""
-          }
-        ]
-      },
-      {
-        "path": "Combat Rules/Actions/Banes/Wrathful Bane.md",
-        "afterHash": 4143974254,
-        "matchCount": 1,
-        "edits": [
-          {
-            "index": 101,
-            "before": "\n- Level: 0",
-            "after": ""
-          }
-        ]
-      },
-      {
-        "path": "Combat Rules/Actions/Banes/Naive Bane.md",
-        "afterHash": 400091746,
-        "matchCount": 1,
-        "edits": [
-          {
-            "index": 104,
-            "before": "\n- Level: 0",
-            "after": ""
-          }
-        ]
-      },
-      {
-        "path": "Combat Rules/Actions/Banes/Loner Bane.md",
-        "afterHash": 22792318,
-        "matchCount": 1,
-        "edits": [
-          {
-            "index": 107,
-            "before": "\n- Level: 0",
-            "after": ""
-          }
-        ]
-      },
-      {
-        "path": "Combat Rules/Actions/Banes/Lazy Bane.md",
-        "afterHash": 3334273134,
-        "matchCount": 1,
-        "edits": [
-          {
-            "index": 133,
-            "before": "\n- Level: 0",
-            "after": ""
-          }
-        ]
-      },
-      {
-        "path": "Combat Rules/Actions/Banes/Insecure Bane.md",
-        "afterHash": 2649357034,
-        "matchCount": 1,
-        "edits": [
-          {
-            "index": 96,
-            "before": "\n- Level: 0",
-            "after": ""
-          }
-        ]
-      },
-      {
-        "path": "Combat Rules/Actions/Banes/Indecisive Bane.md",
-        "afterHash": 1384028431,
-        "matchCount": 1,
-        "edits": [
-          {
-            "index": 102,
-            "before": "\n- Level: 0",
-            "after": ""
-          }
-        ]
-      },
-      {
-        "path": "Combat Rules/Actions/Banes/Defeatist Bane.md",
-        "afterHash": 1014525741,
-        "matchCount": 1,
-        "edits": [
-          {
-            "index": 101,
-            "before": "\n- Level: 0",
-            "after": ""
-          }
-        ]
-      },
-      {
-        "path": "Combat Rules/Actions/Banes/Inattentive Bane.md",
-        "afterHash": 3928372302,
-        "matchCount": 1,
-        "edits": [
-          {
-            "index": 110,
-            "before": "\n- Level: 0",
-            "after": ""
-          }
-        ]
-      },
-      {
-        "path": "Combat Rules/Actions/Banes/Cowardly Bane.md",
-        "afterHash": 11545710,
-        "matchCount": 1,
-        "edits": [
-          {
-            "index": 108,
-            "before": "\n- Level: 0",
-            "after": ""
-          }
-        ]
-      },
-      {
-        "path": "Combat Rules/Actions/Banes/Controlling Bane.md",
-        "afterHash": 3133772143,
-        "matchCount": 1,
-        "edits": [
-          {
-            "index": 128,
-            "before": "\n- Level: 0",
-            "after": ""
-          }
-        ]
-      },
-      {
-        "path": "Combat Rules/Actions/Banes/Arrogant Bane.md",
-        "afterHash": 2288946793,
-        "matchCount": 1,
-        "edits": [
-          {
-            "index": 158,
-            "before": "\n- Level: 0",
-            "after": ""
+            "index": 338,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
           }
         ]
       }
