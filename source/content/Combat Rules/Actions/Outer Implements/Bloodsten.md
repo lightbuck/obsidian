@@ -6,8 +6,7 @@
 	You change the shape of your Bloodsten Prosthetic
 - Flex (Choose) +2
 - Finesse (Choose) +2
-# Special
-## Free Armaments
+# Free Armaments
 For choosing this Power you freely gain the following Armament(s).
 ## Bloodsten Implement
 A [[Melee Armament]] with the [[Prosthetic Aspect]].

@@ -5,8 +5,7 @@
 - "Name Knowledge"
 - "Work with Name"
 
-# Special
-## Free Armaments
+# Free Armaments
 For choosing this Power you freely gain the following Armament(s).
 ## The Flower
 An [[Area Armament]] with the [[Inherent Aspect]].

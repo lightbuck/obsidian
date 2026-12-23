@@ -1,12 +1,13 @@
 *Description*
 
 ---
+
+# Free Armaments
+## Starry Tail
+[[Melee Armament]] with the [[Inherent Aspect]].
 # Special
 ## Movement
 You can use the effect of the [[Mobile Trait]] after the action with that Trait instead of using it before.
-## Armaments
-### Starry Tail
-[[Melee Armament]] with the [[Inherent Aspect]].
 ## Coma
 ### Parabolic Coma 
 *You move with purpose always striving to reach your goal.*

@@ -1,4 +1,5 @@
 [
   "global-search-and-replace",
-  "anchor-display-text"
+  "anchor-display-text",
+  "regex-replace"
 ]

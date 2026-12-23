@@ -8,10 +8,9 @@
 - Manifest (Shape Sculpt) +2
 	You temporarily shift your body in a minor way.
 - Flex (Choose) +2
-# Special
-## Free Armaments
+# Free Armaments
 For choosing this Power you freely gain the following Armament(s).
-### Magma Body
+## Magma Body
 A [[Melee Armament]] with the [[Hefty Aspect]] and the [[Inherent Aspect]]. 
 ## Journey
 When you gain this power choose a Journey, which determines the effects of your [[Magmania Blessing]]. You may gain both the effects of the Journeys by learning this Power twice.

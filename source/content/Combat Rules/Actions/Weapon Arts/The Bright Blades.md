@@ -2,8 +2,7 @@
 
 --- 
 %% High melee DPS, self Damage %%
-# Special
-## Free Armaments
+# Free Armaments
 For choosing this Power you freely gain the following Armament(s).
 ## The Bright Blade
 A [[Melee Armament]].

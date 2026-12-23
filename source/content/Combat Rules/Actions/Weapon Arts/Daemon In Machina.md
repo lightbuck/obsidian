@@ -4,8 +4,7 @@
 [[Skills]]:
 - #PH
 
-# Special
-## Free Armaments
+# Free Armaments
 For choosing this Power you freely gain the following Armament(s).
 ### Demonic Gunblade
 A [[Melee Armament]] with the [[Combined Aspect]].

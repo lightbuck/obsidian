@@ -8,8 +8,7 @@
 - Manifest (Summon Daemon) +3
 	You summon you Daemon as an entity separate from yourself, it can move freely but it needs to be within a 64 meters of you before it unmanifest
 
-# Special
-## Free Armaments
+# Free Armaments
 For choosing this Power you freely gain the following Armament(s).
 ### Daemon
 A [[Defensive Armament]] with the [[Inherent Aspect]].

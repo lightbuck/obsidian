@@ -8,8 +8,7 @@
 [[Skills]]:
 - "Name Knowledge"
 - "Work with Name"
-# Special
-## Free Armaments
+# Free Armaments
 For choosing this Power you freely gain the following Armament(s).
 ### Ravenki Wings
 *Wings of feathers like the night sky with a purple sheen .*

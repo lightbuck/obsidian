@@ -4,8 +4,7 @@
 %%Blessing hex and curse manipulator%%
 [[Skills]]:
 - 
-# Special
-## Free Armaments
+# Free Armaments
 For choosing this Power you freely gain the following Armament(s).
 ### Resono Claws
 A [[Melee Armament]] with the [[Inherent Aspect]] and the [[Paracausal Aspect]].
