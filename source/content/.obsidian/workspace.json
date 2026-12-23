@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Combat Rules/Actions/Hereditary Magics/Resono Magic.md",
+                "file": "Combat Rules/Actions/Drive Techniques/Eagle Eyed Techniques.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Resono Magic"
+              "title": "Eagle Eyed Techniques"
             }
           }
         ]
@@ -174,8 +177,9 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "a625f0e195482a6f",
+  "active": "66452d616f34330a",
   "lastOpenFiles": [
+    "Combat Rules/Actions/Hereditary Magics/Resono Magic.md",
     "Combat Rules/Actions/Drive Techniques/Flirt Techniques.md",
     "Combat Rules/Actions/Banes/Lazy Bane.md",
     "Combat Rules/Actions/Banes/Arrogant Bane.md",
@@ -183,7 +187,6 @@
     "Combat Rules/Actions/Hereditary Magics/Xefor Magic.md",
     "Combat Rules/Actions/Hereditary Magics/Alkean Magic.md",
     "Combat Rules/Actions/Hereditary Magics/Starfolk Magic.md",
-    "Combat Rules/Actions/Hereditary Magics/Resono Magic.md",
     "Combat Rules/Actions/Hereditary Magics/Ravenki Magic.md",
     "Combat Rules/Actions/Drive Techniques/Drive Techniques.md",
     "Combat Rules/Actions/Drive Techniques/Wallrunner Techniques.md",
