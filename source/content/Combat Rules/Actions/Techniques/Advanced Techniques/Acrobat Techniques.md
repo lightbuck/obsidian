@@ -1,6 +1,9 @@
 #WIP
 Description
-Recommended Armaments:
+# Requirements
+Your Health cannot be higher than 3.
+You do not have a [[Vehicle Armament]] equipped.
+# Actions
 #### Main Actions:
 ##### Head Stepper, 1 AP
 - *Description.*

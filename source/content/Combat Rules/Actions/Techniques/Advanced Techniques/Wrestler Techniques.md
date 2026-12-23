@@ -1,6 +1,9 @@
 #WIP
 Wrestler Techniques give characters flexible and damaging moves with the [[Poly Trait]] with some afflictions.
 Recommended Armaments: [[Melee Armament]]
+# Requirements
+You do not have any Armaments except for, [[Universal Armament]] or Armaments with the [[Prosthetic Aspect]].
+# Armament
 #### Main Actions:
 ##### Slide Tackle, 1 AP
 - *You charge forward, destroying anything in your path*

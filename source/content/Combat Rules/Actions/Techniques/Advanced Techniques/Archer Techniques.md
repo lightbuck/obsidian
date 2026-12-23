@@ -1,5 +1,6 @@
 Description
-Recommended Armaments:
+# Requirements
+A [[Firearm Armament]] with the [[Powderless Catalyst]].
 # Special
 ## Traits
 ### Antique Trait

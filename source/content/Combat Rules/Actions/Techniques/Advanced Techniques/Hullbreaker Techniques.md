@@ -1,5 +1,6 @@
 Description
-Recommended Armaments:
+# Requirements
+An [[Area Armament]] or [[Firearm Armament]] with no Catalyst and the [[Hefty Aspect]].
 # Traits
 [[Heavy Trait]] ![[Heavy Trait]]
 # Actions

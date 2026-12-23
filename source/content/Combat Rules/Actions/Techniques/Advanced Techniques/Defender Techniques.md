@@ -1,3 +1,6 @@
+# Requirements
+A [[Melee Armament]] with the [[Parrying Catalyst]].
+# Actions
 #### Main Actions:
 ##### Raise Defenses, 2 AP
 - *You prepare yourself for incoming attacks*

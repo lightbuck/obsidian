@@ -8,7 +8,7 @@ Unlike other Armaments, you don't need to swap to it to use it. As long as it is
 # Catalysts
 This Armament may make use of up to two Catalysts
 - [[Mount Catalyst]]
-- [[Leaping Catalyst
+- [[Leaping Catalyst]]
 - [[Flying Catalyst]]
 - [[Armed Catalyst]]
 - [[Barrier Catalyst]]

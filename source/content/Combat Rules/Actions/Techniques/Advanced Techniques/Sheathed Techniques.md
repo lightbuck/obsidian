@@ -1,27 +1,30 @@
 #WIP
 Description
-Recommended Armaments:
-[[Melee Armament]].
+# Requirements
+One non [[Inherent Aspect|Inherent]] Armament.
+# Special
+Chose a non [[Inherent Aspect|Inherent]] Armament in your possession. All Actions and Effects from this Armament that refer to you 'Chosen Armament' are referring to this Armament.
+# Actions
 #### Main Actions:
 ##### Click Sheathe, 1 AP
 - *You push your weapon ever so slightly using your thumb, preparing to strike.*
-- Effect: Increase both the Amount or the Size of Dices of one of the Damage Rolls of your next Attack by one. 
+- Effect: Increase both the Amount or the Size of Dices of one of the Damage Rolls of your next Attack (of your Chosen Armament) by one. 
 - [[Charge Trait|Charge]] 
 ##### Unsheathe, 1 AP
 - *Description.*
-- Effect: Your next Attack gains the [[Brutal Trait]]. Additionally you may Swap armaments.
+- Effect: Your next Attack (of your Chosen Armament) gains the [[Brutal Trait]]. Additionally you may Swap armaments.
 - [[Charge Trait|Charge]]
 ##### Impossible Cut, 1 AP
 - *Description.*
-- Effect: Your next Melee Attack may target any Foe that you can see within your [[Ranges#Pathable Range|Pathable Range]] as if it was Adjacent to you.
+- Effect: Your next Melee Attack (of your Chosen Armament) may target any Foe that you can see within your [[Ranges#Pathable Range|Pathable Range]] as if it was Adjacent to you.
 - [[Charge Trait|Charge]]
 ##### Reverse Grip, 1 AP
 - *Description.*
-- Effect: Swap the Size and Amount of the Dice of one of the rolls of your next Attack. You may have to use a digital dice roller for this. 
+- Effect: Swap the Size and Amount of the Dice of one of the rolls of your next Attack (of your Chosen Armament). You may have to use a digital dice roller for this. 
 - [[Charge Trait|Charge]]
 ##### Balanced Strike, 1 AP
 - *Description.*
-- Effect: Sum the value of the Size and the Amount of the dices of one of your next Attack's Damage Roll. Halve that amount, the Amount and Size of that Roll both become this new amount. You may have to use a digital dice roller for this. 
+- Effect: Sum the value of the Size and the Amount of the dices of one of your next Attack's Damage Roll (of your Chosen Armament). Halve that amount, the Amount and Size of that Roll both become this new amount. You may have to use a digital dice roller for this. 
 - [[Charge Trait|Charge]]
 #### Combo Actions: 
 ##### Sheathe Weapon, 1 AP
@@ -32,7 +35,7 @@ Recommended Armaments:
 ##### No more games, 3 AP
 - *Description.*
 - Condition: Your last Action did not have the [[Attack Trait]]
-- Effect: Target a Foe, deal 2d8 damage and an extra 1d4 for ever every **consecutive** AP spent on an action without the [[Attack Trait]] or [[Afflict Trait]] including previous turns. This damage bonus can only stack up to 4d4.
+- Effect: Target a Foe, deal 2d8 damage and an extra 1d4 for ever every **consecutive** AP spent on an action without the [[Attack Trait]] or [[Afflict Trait]] including previous turns. This damage bonus can only stack up to 4d4. This action can only be taken with your Chosen Armament.
 -  [[Attack Trait|Attack]] [[Brutal Trait|Brutal]] [[Consumed Trait|Consumed]] 
 ##### Warning Strike, 1 AP
 - *Description.*

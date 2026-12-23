@@ -12,7 +12,7 @@
 ## Free Armaments
 For choosing this Power you freely gain the following Armament(s).
 ### Magma Body
-A [[Melee Armament]] with the [[Stunning Aspect]] and the [[Inherent Aspect]]. 
+A [[Melee Armament]] with the [[Hefty Aspect]] and the [[Inherent Aspect]]. 
 ## Journey
 When you gain this power choose a Journey, which determines the effects of your [[Magmania Blessing]]. You may gain both the effects of the Journeys by learning this Power twice.
 ### Skybound

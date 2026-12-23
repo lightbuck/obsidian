@@ -1,5 +1,8 @@
 A Technique based around swapping Armaments and granting bonuses for doing so.
 Recommended Armaments: At least 3 Armaments of any type, except Armaments who can't be drawn such as Armaments with the [[Inherent Aspect]] or [[Companion Armament|Companion Armaments]]
+# Requirements
+You have more than one Armament.
+# Actions
 #### Main Actions:
 ##### Devil May Juggle, 1 AP
 - *You ready yourself to swap between your armaments.*

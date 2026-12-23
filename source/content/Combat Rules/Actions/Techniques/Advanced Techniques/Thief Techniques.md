@@ -1,6 +1,10 @@
 #WIP
 Description
 Recommended Armaments:
+# Requirements
+Your Health is lower than 3.
+Your Recovery Die's size is lower than a d8.
+# Actions
 #### Main Actions:
 ##### Hide, 1 AP
 - *You hide.*

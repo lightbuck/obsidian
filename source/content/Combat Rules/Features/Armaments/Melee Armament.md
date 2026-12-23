@@ -3,3 +3,4 @@ You may take actions with the [[Melee Trait]].
 # Catalysts
 - [[Reaching Catalyst]]
 - [[Wand Catalyst]]
+- [[Parrying Catalyst]]

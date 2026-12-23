@@ -8,7 +8,7 @@ Additionally, a GM may opt to give a Player's Character Karma for behavior they 
 # Spending Karma
 Karma can be used by players to affect the story, here are some ways it can be used and how much they would cost:
 - A Character you know shows up (-7)
-- A Character that could help you Learn new Actions for your Power shows up (-9)
+- A Character that could help you Learn new Actions for your Power shows up (-9) #PH
 - Create a local event, such as storm forming on the horizon or the power going out (-3)
 - Add something small to the current scene, such as a fire extinguisher or a circuit breaker  (-2)
 - Recover two Wounds when you were already Recovering one (-1)
