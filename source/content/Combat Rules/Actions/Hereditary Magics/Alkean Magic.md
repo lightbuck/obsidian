@@ -19,7 +19,7 @@
 Most Alkeans follow tradition and learn to create bone constructs in the shape of animals. But in the modern era some Alkeans have began making constructs in the shape of low tech weapons. These two traditions are respectively referred to as 'the path of the ancients' and 'the path of the schismatics'. 
 When gaining this Power choose a path, you may learn actions from that path alongside your normal selection of actions. You also gain a special Armament when choosing a Path.
 To choose another path you must gain this Power again.
-### Path of the ancients
+### Path of the Hunter
 #### Starting Companion
 Gain a [[Companion Armament]] with two Catalysts of your choice from its normal list and with the [[Spirited Catalyst]].
 #### Main Actions
@@ -34,6 +34,34 @@ Gain a [[Companion Armament]] with two Catalysts of your choice from its normal 
 - Effect: Choose one of the following benefits to gain, until the end until the beginning of your next turn: +1d6 extra Paracausal Damage, +5 speed, [[Flighted Blessing]] or +2d4 stacks of the [[Protected Blessing]].
 - [[Charge Trait|Charge]] [[Spirit Trait|Spirit (-6)]]
 #### Combo Actions:
+### Path of the Shepherd
+#### Main Actions
+##### Gather Choir, 1 AP
+- *You quickly reshape nearby Spirit Energy into small Critters that fight for you.*
+- Level: 2
+- Effect: Target a Spirit Energy Whisp that you can see, remove it and summon a [[Spirited Critter]] Character. Any Characters You summon with this Action are part of the same Unit. Repeat this effect for every extra AP spent on this action (this necessitates more Spirit Energy Whisps to be present).
+- [[Charge Trait|Charge]] [[Immobile Trait|Immobile]] [[Poly Trait|Poly]]
+##### Herd Guard, 2 AP
+- *You quickly reshape nearby Spirit Energy into a larger beast that fights to protect you.*
+- Level: 2
+- Effect: Target at least three Spirit Energy Whisp that you can see, remove them and summon a [[Spirited Hound]]. Alternatively you can use this action on a [[Spirited Hound]] you have summoned to heal their Health and Stamina back to full.
+- [[Charge Trait|Charge]] [[Immobile Trait|Immobile]]
+##### Black Sheep, 3 AP
+- *You quickly reshape nearby Spirit Energy into a larger beast that fights to protect you.*
+- Level: 2
+- Effect: Target at least five Spirit Energy Whisp that you can see, remove them and summon a [[Spirited Brute]]. Alternatively you can use this action on a [[Spirited Brute]] you have summoned to heal their Health and Stamina back to full.
+- [[Charge Trait|Charge]] [[Immobile Trait|Immobile]]
+#### Drive Actions:
+##### Sacrifice Guard
+- *Description.*
+- Level: 3
+- Effect: Cancel an incoming Attack by retargeting it to a Character that you have summoned. That Character must be within [[Ranges#Pathable Range|Pathable Range]] and is knocked out afterward.
+- [[Driven Trait|Driven]] [[Counter Trait|Counter]]
+##### **Resurrection**
+- *Description.*
+- Level: 7
+- Effect: Summon a Monster, of which you have absorbed the Spirit Energy of. This Character is not on your side and uses the same sheet as the original Monster.
+- [[Driven Trait|Driven]] [[Final Trait|Final]]
 ### Path of the schismatics
 #### Main Actions
 ##### Osseoturgy, 1 AP
