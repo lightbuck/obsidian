@@ -12,17 +12,17 @@ A [[Melee Armament]] with the [[Combined Aspect]].
 #### Main Actions:
 ##### As Brave as a Lion, 1 AP
 - *Description*
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Target a Foe, deal 1d6 damage.
 - [[Melee Trait|Melee]] [[Attack Trait|Attack]] [[Spirit Trait|Spirit(+6)]]
 ##### Rising Daemon, 1 AP
 - *Description*
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Target two Foes, deal 1d4 damage to each.
 - [[Melee Trait|Melee]] [[Attack Trait|Attack]] [[Spirit Trait|Spirit(+6)]]
 ##### Ultrabolide, 1 AP
 - *Description
-- Level: #PHLEVEL
+- Level: 0
 - Effect: lower your Current Stamina to half the value of your Recovery Die if it was higher.
 - [[Charge Trait|Charge]] [[Spirit Trait|Spirit(+6)]]
 
@@ -30,88 +30,88 @@ A [[Melee Armament]] with the [[Combined Aspect]].
 ##### No Absolution, 1 AP
 - *Description*
 - Condition: You have 12 stacks of [[Spirit Energy Blessing|Spirit Energy]]
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Deal an extra 1d6 damage on all Attacks until the end of your turn (This bonus applies multiple times on attacks that say 'deal x damage x times').
 - [[Charge Trait|Charge]] [[Spirit Trait|Spirit(-12)]]
 ##### Cleansing Blade, 1 AP
 - *Description*
 - Condition: You have a Blessing other than the [[Spirit Energy Blessing]] or [[Adrenaline]]
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Remove all stacks of a Blessing other than the [[Spirit Energy Blessing]], gain 6 [[Spirit Energy Blessing|Spirit Energy]]. Alternatively remove all points of [[Adrenaline]] and gain 12 [[Spirit Energy Blessing|Spirit Energy]] per stack removed. 
 - [[Charge Trait|Charge]]
 ##### Fated Ring, 1 AP
 - *Description*
 - Condition: You have 18 stacks of [[Spirit Energy Blessing|Spirit Energy]]
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Target all adjacent Foes, deal 1d6 damage.
 - [[Melee Trait|Melee]] [[Attack Trait|Attack]] [[Spirit Trait|Spirit(-18)]]
 ##### Not a bayonet, 1 AP
 - *Description*
 - Condition: You have 12 stacks of [[Spirit Energy Blessing|Spirit Energy]]
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Target an adjacent Foe, deal 1d8 damage to them twice.
 - [[Melee Trait|Melee]] [[Attack Trait|Attack]] [[Spirit Trait|Spirit(-12)]]
 ##### Gnashing Blade, 1 AP
 - *Description*
 - Condition: You have 36 stacks of [[Spirit Energy Blessing|Spirit Energy]]
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Target an adjacent Foe, deal 2d6 damage to them 3 times.
 - [[Melee Trait|Melee]] [[Attack Trait|Attack]] [[Spirit Trait|Spirit(-36)]] [[Brutal Trait]]
 ##### 8 Paces, 1 AP
 - *Description*
 - Condition: You have 6 stacks of [[Spirit Energy Blessing|Spirit Energy]]
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Target one Foe that you can see, deal 1d8 damage.
 - [[Ranged Trait|Ranged]] [[Attack Trait|Attack]] [[Spirit Trait|Spirit(-6)]]
 ##### Break the gun, 1 AP
 - *Description*
 - Condition: You have 12 stacks of [[Spirit Energy Blessing|Spirit Energy]]
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Target two Foes that you can see, deal 1d8 damage to both.
 - [[Ranged Trait|Ranged]] [[Attack Trait|Attack]] [[Spirit Trait|Spirit(-12)]]
 ##### Daemonic Shot, 1 AP
 - *Description*
 - Condition: You have 36 stacks of [[Spirit Energy Blessing|Spirit Energy]]
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Target a Foe that you can see, deal 3d6 damage.
 - [[Multi Trait|Multi(Ranged,Melee)]] [[Spirit Trait|Spirit(-36)]] [[Piercing Trait|Piercing]] [[Consumed Trait|Consumed]]
 ##### Double Down, 1 AP
 - *Description*
 - Condition: You have 18 stacks of [[Spirit Energy Blessing|Spirit Energy]]
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Target an Radius of four centered on yourself, deal 1d6 damage to all Foes twice.
 - [[Area Trait|Area]] [[Attack Trait|Attack]] [[Spirit Trait|Spirit(-18)]]
 ##### Daemon Zone, 1 AP
 - *Description*
 - Condition: You have 18 stacks of [[Spirit Energy Blessing|Spirit Energy]]
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Target an Cone of three centered angled from you, deal 1d8 damage to all Foes.
 - [[Area Trait|Area]] [[Attack Trait|Attack]] [[Spirit Trait|Spirit(-18)]] [[Surprising Trait|Surprising]]
 ##### Such Devastation, 1 AP
 - *Description*
 - Condition: You have 36 stacks of [[Spirit Energy Blessing|Spirit Energy]]
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Target an Radius of 14 centered on yourself, deal 1d6 damage to all Foes twice.
 - [[Area Trait|Area]] [[Attack Trait|Attack]] [[Spirit Trait|Spirit(-36)]] [[Surprising Trait]] [[Consumed Trait|Consumed]]
 
 #### Drive Actions: 
 ##### Spirit Fest
 - *Description*
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Until the end of this turn, any time you gain [[Spirit Energy Blessing|Spirit Energy]] you gain an extra 6 stacks.
 - [[Driven Trait|Driven]] [[Parallel Trait|Parallel]] 
 ##### Trajectory
 - *Description*
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Take a move action toward a Foe that you can see. If you end in a space adjacent to them your next attack against them gains the [[Spirit Trait|Spirit(+6) Trait]].
 - [[Driven Trait|Driven]] [[Woven Trait|Woven]] 
 ##### Damned Continuation
 - *Description*
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Deal 1d6 damage to the last Foe you damaged, this counts as if it was part of your previous attack.
 - [[Driven Trait|Driven]] [[Woven Trait|Woven]]
 ##### Royal Breaker
 - *Description*
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Take no damage from an attack that is targeting you. Your next attack against the Foe that Attacked you gains the [[Spirit Trait|Spirit(+6) Trait]].
 - [[Driven Trait|Driven]] [[Counter Trait|Counter]]

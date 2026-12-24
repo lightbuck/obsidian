@@ -18,24 +18,24 @@ A [[Melee Armament]] #PH
 - Level: #PHLEVEL
 - Effect: Target one foe within 3 spaces of you, deal 2d6 damage.
 - [[Attack Trait|Attack]] [[Hands Free Trait|Hands Free]] [[Charging Trait|Charging]] 
-##### The Hammer Of The Gods, 3 AP ^b6640f
+##### The Hammer Of The Gods, 3 AP
 - *You channel lightning through your conduit and into a foe as you strike them*
 - Level: #PHLEVEL
 - Effect: Target one Foe, deal 3d8 damage.
-- [[Attack Trait|Attack]] [[Melee Trait|Melee]]  [[Charging Trait|Charging]] 
+- [[Attack Trait|Attack]] [[Melee Trait|Melee]] [[Charging Trait|Charging]] 
 ##### To Fight The Horde, 2 AP
 - *You charge yourself with lightning*
 - Level: #PHLEVEL
 - Effect: Target a Radius of 2 spaces, deal 1d6 damage to all Foes within it.
 - [[Attack Trait|Attack]] [[Area Trait|Area]] 
-##### Threshing Oar, 2 AP ^a5d1a5
+##### Threshing Oar, 2 AP
 - *You lift yourself with lightning, leaping a great distance*
 - Level: #PHLEVEL
 - Effect: Move your speed twice. You may choose to land in a space occupied by a Foe, forcing them to move to an adjacent space.
 - [[Charging Trait|Charging]] [[Move Trait|Move]]
 
 #### Combo Actions: 
-##### Danger, High Voltage, 3 AP ^1cf9b7
+##### Danger, High Voltage, 3 AP
 - *The lightning from one of your strikes jumps to another foe*
 - Condition: Your last action had the [[Charging Trait]] and the [[Attack Trait]]
 - Level: #PHLEVEL

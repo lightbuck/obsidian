@@ -4,7 +4,8 @@
 [[Skills]]:
 - "Name Knowledge"
 - "Work with Name"
-
+# Special
+The Flower is made with ease of use in mind, most of its actions are either Level 0 or 2.
 # Free Armaments
 For choosing this Power you freely gain the following Armament(s).
 ## The Flower
@@ -13,19 +14,24 @@ An [[Area Armament]] with the [[Inherent Aspect]].
 #### Main Actions:
 ##### MAE, 2 AP
 - *Description.*
-- Level: #PHLEVEL
+- Level: 0
 - Effect: 
 - [[Traits]]
 #### Combo Actions: 
 ##### CAE, 1 AP
 - *Description.*
 - Condition: 
-- Level: #PHLEVEL
+- Level: 0
 - Effect: 
 - [[Traits]]
 #### Drive Actions: 
 ##### DAE
 - *Description.*
-- Level: #PHLEVEL
+- Level: 0
 - Effect: 
 - [[Driven Trait|Driven]] [[Woven Trait|Woven]] [[Parallel Trait|Parallel]] [[Counter Trait|Counter]]
+##### Construction
+- *Description.*
+- Level: 0
+- Effect: 
+- [[Driven Trait|Driven]] [[Final Trait|Final]]

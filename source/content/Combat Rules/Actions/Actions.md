@@ -24,4 +24,5 @@ You may only have only one action with the [[Underlevelled Trait]] at any time.
 > Very contextually simple Actions usually have a level of 0 while more complex or powerful Actions usually have a level of 2 or 3
 > [[Final Trait|Final]] Actions always have a level of 7.
 > [[Drive Techniques]] Actions and [[Banes]] always have a level of 0.
+> Martial Arts are always level 2.
 

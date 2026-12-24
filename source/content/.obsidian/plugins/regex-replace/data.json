@@ -7,181 +7,633 @@
   "vaultMatchTimeoutMs": 2000,
   "vaultApplyWarnFiles": 1000,
   "lastVaultReplace": {
-    "startedAt": 1798046895069,
+    "startedAt": 1798075273485,
     "pattern": "- Level: #PHLEVEL",
     "flags": "g",
     "replacement": "- Level: 0",
     "files": [
       {
-        "path": "Combat Rules/Actions/Drive Techniques/Wallrunner Techniques.md",
-        "afterHash": 609928832,
-        "matchCount": 3,
+        "path": "Combat Rules/Actions/Weapon Arts/Shotgun Techniques.md",
+        "afterHash": 3443062732,
+        "matchCount": 8,
         "edits": [
           {
-            "index": 82,
+            "index": 309,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           },
           {
-            "index": 482,
+            "index": 537,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           },
           {
-            "index": 768,
+            "index": 789,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1025,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1562,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1865,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2199,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2447,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           }
         ]
       },
       {
-        "path": "Combat Rules/Actions/Drive Techniques/Venomous Techniques.md",
-        "afterHash": 2793176335,
-        "matchCount": 1,
+        "path": "Combat Rules/Actions/Weapon Arts/Thrown Weapon Techniques.md",
+        "afterHash": 3040424263,
+        "matchCount": 10,
         "edits": [
           {
-            "index": 97,
+            "index": 341,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 569,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 802,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1139,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1382,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1853,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2149,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2560,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2773,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 3011,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           }
         ]
       },
       {
-        "path": "Combat Rules/Actions/Drive Techniques/Trapping Techniques.md",
-        "afterHash": 245775882,
-        "matchCount": 3,
+        "path": "Combat Rules/Actions/Weapon Arts/Sheathed Techniques.md",
+        "afterHash": 1822045524,
+        "matchCount": 11,
         "edits": [
           {
-            "index": 90,
+            "index": 406,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           },
           {
-            "index": 357,
+            "index": 628,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           },
           {
-            "index": 596,
+            "index": 834,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1098,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1354,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1785,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2044,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2537,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 3020,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 3182,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 3419,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           }
         ]
       },
       {
-        "path": "Combat Rules/Actions/Drive Techniques/Path Finder Techniques.md",
-        "afterHash": 2352230222,
-        "matchCount": 2,
+        "path": "Combat Rules/Actions/Weapon Arts/Hullbreaker Techniques.md",
+        "afterHash": 3554116251,
+        "matchCount": 12,
         "edits": [
           {
-            "index": 110,
+            "index": 236,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           },
           {
-            "index": 446,
+            "index": 589,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 868,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1097,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1691,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2250,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2598,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2959,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 3232,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 3493,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 3651,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 3809,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           }
         ]
       },
       {
-        "path": "Combat Rules/Actions/Drive Techniques/Rage Techniques.md",
-        "afterHash": 68641431,
-        "matchCount": 2,
+        "path": "Combat Rules/Actions/Weapon Arts/Juggler Techniques.md",
+        "afterHash": 448168494,
+        "matchCount": 8,
         "edits": [
           {
-            "index": 91,
+            "index": 426,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           },
           {
-            "index": 239,
+            "index": 871,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1181,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1512,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1876,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2348,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2750,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2969,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           }
         ]
       },
       {
-        "path": "Combat Rules/Actions/Drive Techniques/Igniter Techniques.md",
-        "afterHash": 410279029,
-        "matchCount": 2,
+        "path": "Combat Rules/Actions/Weapon Arts/Melee Armament Techniques.md",
+        "afterHash": 2595817339,
+        "matchCount": 10,
         "edits": [
           {
-            "index": 88,
+            "index": 55,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           },
           {
-            "index": 281,
+            "index": 200,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 440,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 777,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1200,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1414,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1851,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2152,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2482,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2807,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           }
         ]
       },
       {
-        "path": "Combat Rules/Actions/Drive Techniques/Flirt Techniques.md",
-        "afterHash": 2141493142,
-        "matchCount": 2,
+        "path": "Combat Rules/Actions/Weapon Arts/Daemon In Machina.md",
+        "afterHash": 3191859743,
+        "matchCount": 18,
         "edits": [
           {
-            "index": 171,
+            "index": 787,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           },
           {
-            "index": 666,
+            "index": 964,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1149,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1455,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1823,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2239,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2505,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2784,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 3074,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 3348,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 3632,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 3947,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 4248,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 4583,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 4871,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 5102,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 5385,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 5597,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           }
         ]
       },
       {
-        "path": "Combat Rules/Actions/Drive Techniques/Eagle Eyed Techniques.md",
-        "afterHash": 3967685910,
-        "matchCount": 3,
+        "path": "Combat Rules/Actions/Weapon Arts/Firearm Armament Techniques.md",
+        "afterHash": 82608090,
+        "matchCount": 11,
         "edits": [
           {
-            "index": 122,
+            "index": 57,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           },
           {
-            "index": 421,
+            "index": 227,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           },
           {
-            "index": 633,
+            "index": 434,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 649,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 916,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1152,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1362,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1654,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2091,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2345,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2771,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           }
         ]
       },
       {
-        "path": "Combat Rules/Actions/Drive Techniques/Drive Techniques.md",
-        "afterHash": 1448615559,
-        "matchCount": 1,
+        "path": "Combat Rules/Actions/Weapon Arts/Companion Armament Techniques.md",
+        "afterHash": 1790852623,
+        "matchCount": 5,
         "edits": [
           {
-            "index": 203,
+            "index": 92,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 448,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 751,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1085,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1333,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           }
         ]
       },
       {
-        "path": "Combat Rules/Actions/Drive Techniques/Disarming Techniques.md",
-        "afterHash": 972253568,
-        "matchCount": 2,
+        "path": "Combat Rules/Actions/Weapon Arts/Area Armament Techniques.md",
+        "afterHash": 1543667062,
+        "matchCount": 11,
         "edits": [
           {
-            "index": 111,
+            "index": 84,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           },
           {
-            "index": 338,
+            "index": 303,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 508,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 725,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1012,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1229,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1502,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1791,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2054,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2516,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 2774,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          }
+        ]
+      },
+      {
+        "path": "Combat Rules/Actions/Weapon Arts/Archer Techniques.md",
+        "afterHash": 3024804244,
+        "matchCount": 6,
+        "edits": [
+          {
+            "index": 215,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 437,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 716,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 967,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1077,
+            "before": "- Level: #PHLEVEL",
+            "after": "- Level: 0"
+          },
+          {
+            "index": 1167,
             "before": "- Level: #PHLEVEL",
             "after": "- Level: 0"
           }

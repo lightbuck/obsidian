@@ -9,7 +9,7 @@
 #### Main Actions:
 ##### Fated and Furious, 1 AP
 - *Description.*
-- Level: #PHLEVEL
+- Level: 3
 - Effect: All Characters on the Battlefield other than Yourself take a point of [[Damage Types#True Damage|True Damage]] the next time they take damage, until the end of the Round.
 - [[Afflict Trait|Afflict]] [[Consumed Trait|Consumed]]
 ##### Single minded destiny, 2 AP

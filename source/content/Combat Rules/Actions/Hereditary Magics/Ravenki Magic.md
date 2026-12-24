@@ -20,61 +20,61 @@ A [[Firearm Armament]] with the [[Wand Catalyst]], the [[Non Lethal Aspect]] and
 #### Main Actions:
 ##### Rude Awakening, 2 AP
 - *You send out a bolt of Dream Energy, disrupting your target's connection to The First Dream.*
-- Level: #PHLEVEL
+- Level: 1
 - Effect: Target one Foe that you can see, deal 3d4 [[Damage Types#False Damage|False]] [[Damage Types#Paracausal Damage|Paracausal]] damage, the target additionally gains stacks of the [[Weakened Hex]] equal to the damage dealt.
 - [[Attack Trait|Attack]] [[Ranged Trait|Ranged]]
 ##### Shiny Inspiration, 2 AP
 - *You send out a bolt of Dream Energy, inspiring your Allies to fight.*
-- Level: #PHLEVEL
+- Level: 1
 - Effect: Target one Foe that you can see, deal 2d4 [[Damage Types#False Damage|False]] [[Damage Types#Paracausal Damage|Paracausal]] damage, all Allies that can see the Target may roll their Recovery Die.
 - [[Attack Trait|Attack]] [[Ranged Trait|Ranged]] [[Aid Trait|Aid]]
 ##### Rest Now, 3 AP
 - *You send out a bolt of Dream Energy, disrupting your target's connection to The First Dream.*
-- Level: #PHLEVEL
+- Level: 1
 - Effect: Target one Foe that you can see, deal 5d4 [[Damage Types#False Damage|False]] [[Damage Types#Paracausal Damage|Paracausal]] damage, the target additionally gains stacks of the [[Weakened Hex]] equal to the damage dealt.
 - [[Attack Trait|Attack]] [[Ranged Trait|Ranged]]
 ##### New Beginnings, 1 AP
 - *You deliver a mote of Dream Energy that reinvigorate your allies.*
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Target an Allied Character that you can see, they gain 2d4 Stamina and their next action gains the [[Ensured Trait]].
 - [[Aid Trait|Aid]] [[Ranged Trait|Ranged]]
 ##### Impossible Flight, 1 AP
 - *Description.*
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Reposition yourself to a space within your [[Ranges#Pathable Range 564a37|Pathable Range]]. Allies adjacent to you when you end this movement gain 1d6 stacks of the [[Energized Blessing]].
 - [[Move Trait|Move]]
 #### Combo Actions: 
 ##### Begin Again, 1 AP
 - *With a flick of your wrist you expand the Dream Energy you previously sent out.*
 - Condition: Your previous Action had the [[Aid Trait]]
-- Level: #PHLEVEL
+- Level: 1
 - Effect: Repeat the effect of your previous action once, targeting a Character within line of sight of one of the Targets of the Triggering Action.
 - [[Aid Trait|Aid]]
 ##### Leave the nest, 1 AP
 - *Description.*
 - Condition: Your previous action had the [[Aid Trait]]
-- Level: #PHLEVEL
+- Level: 1
 - Effect: Target that Ally, that allies gains 2d4 stacks of the [[Energized Blessing]], their next action gains the [[Ensured Trait]].
 - [[Charge Trait|Charge]]
 ##### Fly at Dawn, 1 AP
 - *Description.*
 - Condition: Your previous action had the [[Aid Trait]] or the [[Charge Trait]].
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Move in a line up to your speed twice. Allies adjacent to you when you begin this movement gain 1d6 stacks of the [[Energized Blessing]].
 - [[Traits]]
 #### Drive Actions: 
 ##### Wing Flap
 - *Description.*
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Move in a line by your speed. Alternately target a Character and [[Fling Trait|Fling]] them by 5 spaces.
 - [[Driven Trait|Driven]] [[Woven Trait|Woven]]
 ##### Glide Through
 - *Description.*
-- Level: #PHLEVEL
+- Level: 3
 - Effect: For the rest of the Round all actions gain the [[Step Trait]] with a value of 1.
 - [[Driven Trait|Driven]] [[Parallel Trait|Parallel]]
 ##### **Origin**
 - *Description.*
-- Level: #PHLEVEL
+- Level: 7
 - Effect: #PH
 - [[Driven Trait|Driven]] [[Final Trait|Final]]

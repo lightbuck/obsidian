@@ -14,72 +14,73 @@ Physically speaking Werewolves are still largely humanoid in appearance, althoug
 #### Actions:
 ##### Break the night, 1 AP
 - *With a blood curling howl, transform into your Werewolf form.*
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Howl loudly. Gain the [[Lycan Install]]. Gain a [[Melee Armament]] with the [[Inherent Aspect]], named "King Lycan's Wrath".
 - [[Charge Trait|Charge]] [[Consumed Trait|Consumed]]
-##### Vanished by dawn, 1 AP
-- *You return to your base form.*
-- Level: #PHLEVEL
-- Effect: Howl loudly. Remove the [[Lycan Install]] and remove the [[Melee Armament]] with the [[Inherent Aspect]] named "King Lycan's Wrath".
-- [[Charge Trait|Charge]]
 ##### Eclipse, 2 AP
 - *You transform partially or for a small moment.*
-- Level: #PHLEVEL
+- Level:  2
 - Effect: Snarl audibly. For the next action you are considered as if you had the [[Lycan Install]] for the conditions of [[Lycanthropy]] Combo Actions.
 - [[Charge Trait|Charge]]
 #####  Wolf at the door, 1 AP
 - *You leap at your foe.*
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Take two Move actions, any foes adjacent to you at the end of this movement gain the [[Hunted Curse]].
 - [[Move Trait|Move]] [[Afflict Trait|Afflict]]
 ##### The smell of fear, 1 AP
 - *You smell the fear of a foe you hunted before.*
-- Level: #PHLEVEL
+- Level: 3
 - Effect: Target a Unit whose Health you damaged at any point in the past, they gain the [[Hunted Curse]].
 - [[Afflict Trait|Afflict]]
 ##### Fetch, 1 AP
 - *You grab a foe and take them with you*
-- Level: #PHLEVEL
+- Level: 3
 - Effect: Target a Character of the same Size as you or smaller, take two move actions. If at any point during this movement you become adjacent to the Target, you may reposition them to another space adjacent to you at the end of your movement. 
 - [[Move Trait|Move]]
 
 
 #### Combo Actions: 
+##### Vanished by dawn, 1 AP
+- *You return to your base form.*
+- Condition: You have the [[Lycan Install]]
+- Level: 0
+- Effect: Howl loudly. Remove the [[Lycan Install]] and remove the [[Melee Armament]] with the [[Inherent Aspect]] named "King Lycan's Wrath".
+- [[Charge Trait|Charge]]
 ##### Crescent Slash, 3 AP
 - *You claw at your foes*
 - Condition: You have the [[Lycan Install]]
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Deal 2d6 damage three times, choosing a target every time.
 - [[Attack Trait|Attack]] [[Melee Trait|Melee]]
 ##### Tearing Rush, 3 AP
 - *You claw at your foes*
 - Condition: You have the [[Lycan Install]]
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Take a move action, target a Foe at any point during that movement and deal 3d8 damage.
 - [[Attack Trait|Attack]] [[Melee Trait|Melee]] [[Move Trait|Move]]
 ##### Howl, 3 AP
 - *You emit an howl to intimidate your foes an rally your allies.*
 - Condition: You have the [[Lycan Install]]
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Howl loudly. All Foes currently on the battlefield take 1d4 damage, afterward they gain the [[Hunted Curse]].
 - [[Afflict Trait|Afflict]] [[Mental Trait]]
 ##### Chaotic Thrashing, 3 AP
 - *You claw at your foe in an erratic fashion.*
 - Condition: You have the [[Lycan Install]]
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Target a Foe, deal 3d12 damage.
 - [[Attack Trait|Attack]] [[Melee Trait|Melee]] [[Consumed Trait|Consumed]] [[Brutal Trait|Brutal]]
 ##### Bite at the air, 1 AP
 - *You menacingly snap at the air to scare a foe.*
 - Condition: You have the [[Lycan Install]]
-- Level: #PHLEVEL
+- Level: 0
 - Effect: Target a Foe that you can see, if they don't have the [[Hunted Curse]] they gain it, otherwise they take 1d6 damage.
 - [[Attack Trait|Attack]] [[Mental Trait|Mental]]
 
-#### Reactions: 
+#### Reactions:  #PH
 ##### Name, R
 - *Description*
 - Condition:
-- Level: #PHLEVEL
+- Level: 0
 - Effect:
 - [[Traits]]
