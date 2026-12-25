@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Combat Rules/Actions/Hereditary Magics/Alkean Magic.md",
+                "file": "Combat Rules/Actions/Hereditary Magics/Resono Magic.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Alkean Magic"
+              "title": "Resono Magic"
             }
           }
         ]
@@ -179,8 +179,9 @@
   },
   "active": "a625f0e195482a6f",
   "lastOpenFiles": [
-    "Combat Rules/NPCs/Pre Made NPCs/Spirits/Spirited Brute.md",
+    "Combat Rules/Actions/Hereditary Magics/Ravenki Magic.md",
     "Combat Rules/Actions/Hereditary Magics/Alkean Magic.md",
+    "Combat Rules/NPCs/Pre Made NPCs/Spirits/Spirited Brute.md",
     "Combat Rules/NPCs/Pre Made NPCs/Spirits/Spirited Hound.md",
     "Combat Rules/NPCs/Pre Made NPCs/Spirits/Spirited Critter.md",
     "Combat Rules/Traits/Basic Traits/Surprising Trait.md",
@@ -207,7 +208,6 @@
     "Combat Rules/Actions/Outer Implements/The Bright Blades.md",
     "Combat Rules/Actions/Outer Implements/Rouge Bud.md",
     "Combat Rules/Actions/Outer Implements/Daemonic Possession.md",
-    "Combat Rules/Actions/Outer Implements/Bloodsten.md",
     "Miscellaneous Rules/Origins/Zodiac Events",
     "Miscellaneous Rules/Origins/Kins",
     "Miscellaneous Rules/Origins",

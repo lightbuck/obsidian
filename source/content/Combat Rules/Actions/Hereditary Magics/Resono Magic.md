@@ -35,7 +35,7 @@ A [[Melee Armament]] with the [[Inherent Aspect]] and the [[Paracausal Aspect]].
 - Effect: Target all Allies adjacent to you. These Targets always count as adjacent to you for Actions from [[Resono Magic]]. This effect lasts until you take damage to your Health or if you take self damage. Any time any of these Targets take [[Damage Types#Paracausal Damage|Paracausal Damage]] you also take an equal amount of [[Damage Types#False Damage|False Damage]], but only Once for the Attack that dealt that damage.
 - [[Step Trait|Step(7)]] [[Charge Trait|Charge]]
 ##### Got a Feeling, 1 AP
-- *You expose an Ally's life force, empowering their attacks but making them exposed.*
+- *You expose an Ally's life force, empowering their attacks but making yourself exposed.*
 - Level: 0
 - Effect: Target yourself or an ally adjacent to you. The Target's next [[Melee Trait|Melee]] [[Attack Trait|Attack]] deals double the [[Damage Types#Paracausal Damage|Paracausal Damage]] it would normally deal. You also gain 1d6 stacks of the [[Weakened Hex]] after taking that action.
 - [[Step Trait|Step(3)]] [[Charge Trait|Charge]]
