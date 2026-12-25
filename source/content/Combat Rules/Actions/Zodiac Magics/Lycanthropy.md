@@ -1,7 +1,7 @@
 #WIP
 *Some call it a disease, some call it a curse, but talk to any werewolf and they'll tell you a different story. A story of self discovery, of embracing one's untamed side, of giving in to the temptation to howl at the moon and finding true freedom.
 
-Becoming a Werewolf is a process requiring multiple steps. The individual must sleep with the moonlight hitting their face, for seven nights in a row. Many usually opt to sleep directly on the surface of a Moon to ensure to be affected by its light. On the seventh night, the individual will experience a dream in which they experience the death of King Lycan, a real event which preceded transformation of King Lycan into a Werewolf and the first known case of Lycanthropy, hence the name. If the individual does not act to preserve their own life within the dream they then will awaken capable of transforming at will, which they do by recalling the dream itself.
+Becoming a Werewolf is a process requiring multiple steps. The individual must sleep with the moonlight hitting their face, for seven nights in a row. Many usually opt to sleep directly on the surface of a Moon to ensure to be affected by its light. On the seventh night, the individual will experience a Dream reenacting the moment King Mannar Wer Lycan, became the first Werewolf. The details of the event are lost to history but it is known the event was violent in nature. Upon the end of the dream the individual will transform for the first time. To transform a Werewolf simply needs to attempt to recall the events of the dream (which they won't do successfully) or they must stare at a moon for seven seconds.
 
 Physically speaking Werewolves are still largely humanoid in appearance, although they take on wolf like traits such as a tail, claws, fur covering their body, a canine head. After their first transformation some werewolves permanently retain some wolf like traits such as canine ears or sharp teeth, which traits if any is up to chance.*
 
@@ -62,8 +62,8 @@ Physically speaking Werewolves are still largely humanoid in appearance, althoug
 - *You emit an howl to intimidate your foes an rally your allies.*
 - Condition: You have the [[Lycan Install]]
 - Level: 0
-- Effect: Howl loudly. All Foes currently on the battlefield take 1d4 damage, afterward they gain the [[Hunted Curse]].
-- [[Afflict Trait|Afflict]] [[Mental Trait]]
+- Effect: Howl loudly. All Foes currently on the battlefield take 1d4 [[Damage Types#False Damage|False Damage]] , afterward they gain the [[Hunted Curse]].
+- [[Afflict Trait|Afflict]]
 ##### Chaotic Thrashing, 3 AP
 - *You claw at your foe in an erratic fashion.*
 - Condition: You have the [[Lycan Install]]
